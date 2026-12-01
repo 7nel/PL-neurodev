@@ -690,5 +690,16 @@
     "pratique": "Pour ta pratique au CO : un élève en difficulté de lecture peut avoir un profil hétérogène, donc évaluer au moins phonologie, dénomination rapide et orthographe plutôt que supposer un seul mécanisme, sans en déduire d'exercices visuels dont l'effet n'est pas établi.",
     "preuve": "floue",
     "source": "Mancarella, M., Wouters, J., Facoetti, A., & Ghesquière, P. (2026). Insights into the multi-factorial nature of reading difficulties: Exploring phonological, visual, and attentional challenges in children. *Journal of Communication Disorders, 119*, Article 106606. https://doi.org/10.1016/j.jcomdis.2025.106606"
+  },
+  {
+    "date": "2026-12-01",
+    "themes": [
+      "tdah"
+    ],
+    "titre": "TDA/H : sur évaluations en aveugle, l'effet des traitements non médicamenteux devient incertain",
+    "resume": "Rappel : **les effets des traitements non médicamenteux du TDA/H (entraînement cognitif, neurofeedback, interventions comportementales) ne sont plus significatifs quand l'évaluation est faite par des juges probablement en aveugle**, alors qu'ils le sont sur les évaluations de proches. Méta-analyse d'essais contrôlés randomisés chez des enfants et adolescents ; aucune publication récente solide trouvée sur les 72 dernières heures.",
+    "limites": "Source primaire non relue cette session (accès à PubMed et aux éditeurs bloqué) : contenu rappelé de mémoire, chiffres volontairement omis, à vérifier avant tout usage. Les « juges probablement en aveugle » restent une approximation, car les enseignants et parents voient souvent l'intervention ; les essais sont hétérogènes et antérieurs à 2013. Zone floue : l'absence d'effet en aveugle n'établit pas l'absence d'effet fonctionnel.",
+    "pratique": "Pour ta pratique au CO : ne présenter aucune intervention non médicamenteuse comme remplaçante d'un suivi médical, et mesurer l'effet en classe par des observations indépendantes plutôt que sur le seul ressenti de l'équipe.",
+    "source": "Sonuga-Barke, E. J. S., Brandeis, D., Cortese, S., Daley, D., Ferrin, M., Holtmann, M., et al. (2013). Nonpharmacological interventions for ADHD: Systematic review and meta-analyses of randomized controlled trials of dietary and psychological treatments. *American Journal of Psychiatry, 170*(3), 275–289. https://doi.org/10.1176/appi.ajp.2012.12070991 (référence et DOI cités de mémoire, non vérifiés)"
   }
 ]
