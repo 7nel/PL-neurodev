@@ -1699,5 +1699,142 @@
         "texte": "Résultats propres au TDA/H et à l'autisme dans l'étude ABCD sur la discordance jeune-parent, à chercher dans le texte intégral."
       }
     ]
+  },
+  {
+    "date_debut": "2026-11-24",
+    "date_fin": "2026-11-30",
+    "titre": "Semaine du 24 au 30 novembre 2026",
+    "essentiel": [
+      "**Symptômes autistiques à 15 ans : liés à la délinquance à 18 ans chez les filles, pas chez les garçons.** Chez une adolescente aux traits autistiques, un comportement transgressif mérite une lecture qui inclut ses difficultés sociales. L'étude porte sur des symptômes et non des diagnostics, dans une seule cohorte néerlandaise de 665 jeunes, et seul le résumé a été lu.",
+      "**Jeunes autistes en fin de scolarité : l'anxiété et la dépression ne diminuent pas après le secondaire.** Les parents cotent la dépression plus haut que les jeunes eux-mêmes, ce qui plaide pour croiser les deux récits et préparer le relais de soins avant la sortie de l'école. L'étude ne compte que 52 jeunes américain·es, dont 26 au suivi.",
+      "**Maltraitance : des difficultés émotionnelles dans tous les groupes, plus lourdes chez les adolescentes défavorisées.** Les écarts s'expliquent surtout par le genre et la pauvreté pris séparément, et les jeunes d'un même groupe restent très différents entre eux : le repérage doit rester individuel. Il s'agit d'associations observées en Angleterre, connues par le résumé seulement."
+    ],
+    "items": [
+      {
+        "section": "etude",
+        "themes": [
+          "tsa"
+        ],
+        "preuve": "floue",
+        "titre": "Symptômes autistiques à l'adolescence : lien avec la délinquance chez les filles seulement",
+        "texte": "**À retenir :** chez **665 adolescent·es** néerlandais·es, les symptômes autistiques mesurés à 15 ans sont associés à la délinquance trois ans plus tard **chez les filles, mais pas chez les garçons**.\n\n**Résultats :**\n- Sur l'ensemble de l'échantillon, plus de symptômes autistiques va avec plus de délinquance et d'agressivité, mais le lien s'affaiblit une fois pris en compte la consommation de drogues et le score de QI.\n- Chez les filles, le lien persiste dans les modèles complètement ajustés, pour la délinquance et pour l'**agressivité proactive** (planifiée, orientée vers un but).\n- Les difficultés de traitement sensoriel sont associées à plus d'agressivité, mais elles n'expliquent pas le lien entre symptômes autistiques et délinquance.\n\n**Ce que ça change :** chez une adolescente aux traits autistiques, un comportement transgressif ne se lit pas seulement comme un problème de discipline : les difficultés de communication sociale et la consommation de substances font partie de l'analyse. L'étude ne dit pas pourquoi le lien apparaît chez les filles ni ce qui le réduirait.\n\n**L'étude :** les symptômes autistiques à l'adolescence prédisent-ils la délinquance et l'agressivité, et ce lien diffère-t-il selon le sexe ? Cohorte néerlandaise en population générale enrichie en jeunes à risque (**N = 665, 53,5 % de filles**). Symptômes autistiques évalués à 15 ans ; délinquance et agressivité autorapportées à 18 ans.\n\n**Niveau de preuve :** faible pour la pratique : cohorte prospective de taille correcte, mais observationnelle, dans un seul pays, et seul le résumé a été lu (via des notices de bases de données).\n\n**Limites :**\n- Symptômes autistiques mesurés de façon dimensionnelle, pas de diagnostic : les résultats ne s'appliquent pas tels quels aux élèves diagnostiquées autistes.\n- Association seulement : d'autres facteurs (trauma, entourage, TDA/H) peuvent intervenir ; leur prise en compte n'a pas été vérifiée.\n- Délinquance autorapportée ; nombre de filles avec des symptômes élevés et tailles d'effet non connus.\n- Seul le résumé a été lu ; liste complète des auteur·es, volume et date exacte de mise en ligne non vérifiés.\n\nSmallenburg, L., et al. (2026). Autism symptoms and delinquency in adolescent boys and girls. *Journal of Psychiatric Research*. Publication en ligne avant impression, novembre 2026. https://doi.org/10.1016/j.jpsychires.2026.11.017 (co-auteur·es et volume non vérifiés)"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tsa"
+        ],
+        "preuve": "floue",
+        "titre": "Jeunes autistes : anxiété et dépression stables après la sortie du secondaire",
+        "texte": "**À retenir :** chez **52 jeunes autistes** suivi·es de la fin du secondaire au début de l'âge adulte, les symptômes d'anxiété et de dépression **ne diminuent pas** sur environ deux ans.\n\n**Résultats :**\n- Les parents cotent les symptômes dépressifs **plus haut que les jeunes eux-mêmes** ; pour l'anxiété, les deux récits ne diffèrent pas.\n- Les scores d'anxiété et de dépression restent stables entre les deux temps de mesure.\n- Un diagnostic d'anxiété ou de dépression posé auparavant va avec des scores plus élevés ; mais l'anxiété autorapportée par les jeunes distingue mal ceux et celles qui ont un diagnostic (effet petit).\n\n**Ce que ça change :** la sortie de l'école ne règle pas les difficultés internalisées des jeunes autistes : le relais vers les soins se prépare avant la fin de la scolarité. Un questionnaire rempli par l'élève seul·e peut sous-estimer son anxiété ou sa dépression : croiser avec le récit parental et l'observation.\n\n**L'étude :** comment les symptômes rapportés par les parents et par les jeunes évoluent-ils au passage à l'âge adulte ? Suivi longitudinal de 52 élèves autistes du secondaire aux États-Unis (âge moyen 17,2 ans) et de leurs parents, avec les échelles DSM « Problèmes dépressifs » et « Problèmes anxieux » du système ASEBA ; 26 jeunes avaient quitté l'école au suivi (âge moyen 19,2 ans).\n\n**Niveau de preuve :** faible : très petit échantillon, sans groupe de comparaison non autiste, et seul le résumé a été lu.\n\n**Limites :**\n- 52 jeunes au départ, 26 sorti·es de l'école au suivi : puissance statistique faible, stabilité des scores à confirmer.\n- Outils ASEBA non conçus pour l'autisme ; les auteur·es suggèrent des mesures d'anxiété propres à l'autisme.\n- Diagnostics antérieurs rapportés par les parents, non vérifiés cliniquement.\n- Seul le résumé a été lu.\n\nCrown, M. J., Krishnan, S., & Orsmond, G. I. (2026). Parent- and youth-reported anxiety and depressive symptoms in autistic youth over the transition to adulthood. *Journal of Autism and Developmental Disorders*. Publication en ligne le 26 novembre 2026. https://doi.org/10.1007/s10803-026-07621-9"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "attachement",
+          "transversal"
+        ],
+        "preuve": "floue",
+        "titre": "Maltraitance : un effet émotionnel dans tous les groupes, plus lourd chez les adolescentes défavorisées",
+        "texte": "**À retenir :** chez des adolescent·es d'Angleterre, la maltraitance est associée à plus de difficultés émotionnelles dans tous les groupes sociaux, avec la **charge la plus lourde chez les filles en situation de pauvreté** et chez les jeunes qui ne se déclarent ni fille ni garçon.\n\n**Résultats :**\n- La plupart des écarts entre groupes s'expliquent par les effets séparés du genre, de l'origine, de la pauvreté du foyer, de l'année scolaire et de la défavorisation de l'école.\n- Une part plus petite vient de la combinaison de ces positions (effet intersectionnel) : **5,25 %** de la variance entre groupes chez les jeunes maltraité·es, contre 3,46 % chez les autres.\n- À position sociale égale, les jeunes restent très différent·es entre eux et elles.\n\n**Ce que ça change :** les catégories sociales indiquent où les difficultés sont plus fréquentes, pas qui va mal. Pour les élèves au parcours de maltraitance, le repérage des difficultés émotionnelles reste individuel, avec une vigilance accrue pour les adolescentes en précarité.\n\n**L'étude :** l'association entre maltraitance et difficultés émotionnelles varie-t-elle selon les positions sociales combinées ? Analyse multiniveau intersectionnelle (MAIHDA à coefficients aléatoires) dans un vaste échantillon communautaire d'élèves d'Angleterre ; un compte rendu indique **19 590 élèves**, chiffre non vérifié dans l'article.\n\n**Niveau de preuve :** modéré pour la description (grand échantillon) ; badge « floue » parce que seuls le résumé et des comptes rendus ont été lus.\n\n**Limites :**\n- Données probablement transversales et autorapportées : on ne sait pas dans quel ordre surviennent maltraitance et difficultés (design non vérifié).\n- Contexte anglais ; transposition à la Suisse non étudiée.\n- Les auteur·es présentent l'étude comme la première de ce type : à répliquer. Un corrigendum existe, son contenu n'a pas été lu.\n- Source des données, mesures et date exacte de publication (le 24 novembre selon un compte rendu) non vérifiées.\n\nHavers, F., Fazel, M., Smuk, M., Fancourt, D., Fonagy, P., McCrone, P., Pavarini, G., Bhui, K., Hosang, G. M., & Shakoor, S. (2026). Intersectional inequalities in childhood maltreatment and adolescent emotional problems in England: A random-coefficient MAIHDA analysis. *Epidemiology and Psychiatric Sciences*. https://doi.org/10.1017/S2045796026100699 (initiales des auteur·es, volume et numéro d'article non vérifiés)"
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**Chez une élève aux traits autistiques qui transgresse les règles, inclure dans l'analyse du comportement ses difficultés de communication sociale et une éventuelle consommation de substances, avant toute réponse uniquement disciplinaire.** Smallenburg et al. (2026) trouvent un lien entre symptômes autistiques et délinquance chez les filles, qui persiste après ajustement. Réserve : association dans une cohorte néerlandaise, sans test d'intervention ; l'idée qu'une analyse fonctionnelle réduise ces comportements est une extrapolation."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**Pour un·e élève autiste en 11e, inscrire dans le projet de transition un relais explicite pour la santé psychique (qui suit, à qui transmettre), et recueillir à la fois le récit de l'élève et celui des parents sur l'anxiété et l'humeur.** Crown et al. (2026) montrent que les symptômes ne baissent pas après la sortie de l'école et que les deux récits divergent pour la dépression. Réserve : 52 jeunes américain·es, et l'effet d'un relais organisé dès l'école n'a pas été testé."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "attachement",
+          "transversal"
+        ],
+        "texte": "**Dans le groupe socio-émotionnel, repérer les difficultés émotionnelles élève par élève chez les jeunes exposés à la maltraitance, sans les déduire de leur genre ou de leur milieu.** Havers et al. (2026) trouvent une charge plus lourde chez les adolescentes défavorisées, mais une grande variabilité au sein de chaque groupe. Réserve : étude anglaise, associations, résumé seul lu ; la conduite proposée n'a pas été évaluée."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "tsa"
+        ],
+        "titre": "Autisme suisse romande annonce une étude sur la scolarité des élèves autistes",
+        "texte": "Autisme suisse romande relaie une étude sur la scolarité des élèves autistes.\n\nElle est menée par le Réseau Neurodev de la Haute école de travail social et de la santé Lausanne (HETSL), avec un laboratoire de l'Université Paris Cité (LPPS). La page, datée du 8 octobre 2026, ne donne ni calendrier ni premiers résultats.\n\nStatut : source secondaire (page d'actualités de l'association), connue par un moteur de recherche ; page non consultée directement. Antérieure à la semaine, mais non signalée jusqu'ici."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "transversal"
+        ],
+        "titre": "Loi sur l'école valaisanne : délai référendaire de 90 jours, date de départ non trouvée",
+        "texte": "Aucune date de publication de la Loi sur l'école valaisanne au Bulletin officiel n'a été trouvée : le délai référendaire et l'entrée en vigueur restent inconnus.\n\nSelon les règles cantonales, un référendum demande 3 000 signatures déposées dans les 90 jours qui suivent la publication au Bulletin officiel ; le Conseil d'État fixe ensuite l'entrée en vigueur. Aucune nouvelle sur le contre-projet fédéral à l'Initiative pour l'inclusion n'a été trouvée non plus pour la semaine.\n\nStatut : règle générale tirée de la page cantonale sur le référendum (vs.ch), connue par un moteur de recherche ; ni le Bulletin officiel ni les communiqués du Parlement fédéral n'ont pu être consultés."
+      },
+      {
+        "section": "divergence",
+        "themes": [
+          "tsa",
+          "transversal"
+        ],
+        "titre": "Dépression à l'adolescence : l'élève en dit-il plus, ou moins, que ses parents ?",
+        "texte": "Deux études récentes donnent des résultats opposés sur la source qui rapporte le plus de dépression.\n\n- **Population générale (étude ABCD, revue du 17 au 23 novembre) :** les jeunes signalent plus souvent la dépression et les idées suicidaires que leurs parents.\n- **Jeunes autistes (Crown et al., 2026) :** les parents cotent les symptômes dépressifs plus haut que les jeunes.\n- Les deux études diffèrent par la population, l'âge, l'outil (entretien diagnostique ou questionnaire) et la taille (11 868 jeunes contre 52).\n\nPoint clé : aucune source ne suffit seule, et le sens de l'écart peut dépendre du profil de l'élève. Chez un·e élève autiste, une faible plainte dépressive ne permet pas d'exclure une dépression."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**« Les adolescentes autistes sont plus exposées à la délinquance. »** L'étude de Smallenburg et al. mesure des symptômes autistiques en population générale, pas un diagnostic, et décrit une association sans en établir la cause."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**« Les difficultés sensorielles expliquent l'agressivité des jeunes autistes. »** Dans la même étude, elles sont associées à l'agressivité, mais n'expliquent pas le lien entre symptômes autistiques et comportements agressifs ou délinquants."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "attachement",
+          "transversal"
+        ],
+        "texte": "**« La maltraitance a des effets propres à chaque combinaison de genre, d'origine et de milieu. »** Havers et al. trouvent surtout des effets qui s'additionnent ; la part propre aux combinaisons est petite (environ 5 % de la variance entre groupes)."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "Calendrier et premiers résultats de l'étude HETSL / Université Paris Cité sur la scolarité des élèves autistes en Suisse romande."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "di-tsaf"
+        ],
+        "texte": "Article de Singer et al. (*Drug and Alcohol Dependence*, numéro du 1er novembre 2026) sur les liens entre exposition prénatale à l'alcool, comportement du nourrisson, QI verbal et mémoire de travail : résultats non encore lus."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "transversal"
+        ],
+        "texte": "Publication de la Loi sur l'école valaisanne au Bulletin officiel (début du délai référendaire) et calendrier de la commission du Conseil des États pour le contre-projet à l'Initiative pour l'inclusion."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "Texte intégral de Smallenburg et al. (2026) : nombre de filles concernées, tailles d'effet, et prise en compte du TDA/H et du trauma dans les analyses."
+      }
+    ]
   }
 ]
