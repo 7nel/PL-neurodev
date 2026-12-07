@@ -737,5 +737,16 @@
     "pratique": "Pour ta pratique au CO : les volets du programme (flexibilité, fixation d'objectifs, planification) peuvent inspirer du travail explicite en groupe, en gardant à l'esprit qu'il a été testé en primaire.",
     "preuve": "floue",
     "source": "Kenworthy, L., Anthony, L. G., Naiman, D. Q., Cannon, L., Wills, M. C., Luong-Tran, C., Werner, M. A., Alexander, K. C., Strang, J., Bal, E., Sokoloff, J. L., & Wallace, G. L. (2014). Randomized controlled effectiveness trial of executive function intervention for children on the autism spectrum. *Journal of Child Psychology and Psychiatry, 55*(4), 374–383. https://doi.org/10.1111/jcpp.12161"
+  },
+  {
+    "date": "2026-12-07",
+    "themes": [
+      "tdl-tdc"
+    ],
+    "titre": "TDC : les interventions motrices à l'école améliorent la motricité, surtout quand l'enseignant·e les mène",
+    "resume": "Une méta-analyse récente (2026) rapporte un effet **large des interventions motrices scolaires sur la performance motrice (g = 1,06 ; IC 95 % 0,60–1,53)** chez des 5–19 ans avec TDC ou TDC probable. Elle inclut 35 études, dont 18 (47 tailles d'effet) en méta-analyse ; les programmes menés par l'enseignant·e donneraient des effets plus grands que ceux d'intervenant·es externes.",
+    "limites": "Je n'ai pas pu lire le résumé original ni le texte intégral (accès bloqué) : les chiffres viennent d'un compte rendu de recherche, à vérifier dans l'article. Une taille d'effet poolée large sur des études de petite taille, souvent non aveugles, est probablement gonflée ; on ignore l'hétérogénéité, le risque de biais et si le gain se maintient ou se transfère à la participation et à l'écriture. Article en ligne avant publication ; titre et liste complète des auteur·es non vérifiés.",
+    "pratique": "Au CO, des séquences motrices courtes et régulières intégrées à la classe par l'enseignant·e sont plausibles, mais le gain porte sur la motricité mesurée, pas démontré sur l'écriture ou l'autonomie ; garder les aménagements (clavier, temps) en parallèle.",
+    "source": "Pohjanvirta, [co-auteur·es non vérifié·es]. (2026). [Titre non vérifié ; méta-analyse des interventions motrices scolaires pour le TDC]. *Archives of Physical Medicine and Rehabilitation*. https://doi.org/10.1016/j.apmr.2026.06.004"
   }
 ]
