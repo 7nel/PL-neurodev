@@ -1836,5 +1836,142 @@
         "texte": "Texte intégral de Smallenburg et al. (2026) : nombre de filles concernées, tailles d'effet, et prise en compte du TDA/H et du trauma dans les analyses."
       }
     ]
+  },
+  {
+    "date_debut": "2026-12-01",
+    "date_fin": "2026-12-07",
+    "titre": "Semaine du 1er au 7 décembre 2026",
+    "essentiel": [
+      "**TDA/H : la stimulation électrique à domicile n'améliore pas la mémoire de travail.** Dans un essai randomisé contre placebo (44 jeunes), seul l'avis des parents sur l'inattention progresse, un résultat exploratoire. Petit effectif : l'essai ne permet pas de conclure à une absence totale d'effet, mais rien ne justifie de recommander la tDCS.",
+      "**Élèves HPI : les seuils habituels laissent passer une partie des troubles de la lecture et de l'écrit.** Chez 114 enfants doublement exceptionnels, le seuil du DSM-5 (7e centile) sous-estime fortement les troubles spécifiques des apprentissages. Seuils alternatifs issus d'une seule étude francophone, à ne pas appliquer tels quels.",
+      "**Ados autistes : même temps d'écran que leurs pairs, mais plus de jeu vidéo problématique.** Ils jouent davantage seuls et utilisent moins les réseaux sociaux et la vidéo. Données déclarées, environ 200 jeunes autistes, lettre de recherche lue seulement à travers la presse."
+    ],
+    "items": [
+      {
+        "section": "etude",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDA/H : la stimulation électrique à domicile ne renforce pas la mémoire de travail",
+        "preuve": "nuance",
+        "texte": "**À retenir :** chez **44 enfants et adolescent·es** avec un TDA/H, dix séances de stimulation transcrânienne à courant continu (tDCS) à domicile **n'améliorent pas la mémoire de travail** par rapport à une stimulation factice.\n\n**Résultats :**\n- Critère principal (tâche *n-back*) : différence nulle entre les groupes (d′ : **−0,12** ; IC 95 % −0,45 à 0,22 ; p = 0,49).\n- Autres mesures neurocognitives : aucune différence.\n- Inattention cotée par les parents : plus basse dans le groupe stimulé, après l'intervention et au suivi. Les auteur·es jugent ce résultat exploratoire et d'intérêt clinique incertain.\n- Traitement décrit comme bien toléré.\n\n**Ce que ça change :** rien ne justifie de conseiller la tDCS à domicile à une famille d'élève avec un TDA/H. Les appareils vendus en ligne ne s'appuient pas sur cet essai.\n\n**L'étude :** essai randomisé contrôlé contre stimulation factice, mené par un consortium européen (liste des auteur·es). Jusqu'à 10 séances de 20 minutes à 2 mA sur le cortex préfrontal dorsolatéral, des deux côtés, couplées à un entraînement de la mémoire de travail. Âge médian : 12 ans.\n\n**Niveau de preuve :** modéré : randomisation et contrôle par stimulation factice, mais petit effectif, donc peu de puissance pour détecter un effet modeste.\n\n**Limites :**\n- Petit échantillon : un résultat nul ne prouve pas l'absence d'effet.\n- Effectif incertain : 44 randomisés selon le résumé, 38 selon une source secondaire.\n- Seul critère positif rapporté par les parents, qui ne sont pas forcément restés en aveugle : risque de biais d'attente.\n- Texte intégral non lu : résultats tirés du résumé, de la notice PubMed et de l'éditorial associé.\n\nSchlechter, F., Wrachtrup Calzado, I., Brauer, H., Prehn-Kristensen, A., Krauel, K., Breitling-Ziegler, C., Freitag, C. M., … Siniatchkin, M. (2026). Home-based transcranial direct current stimulation in children and adolescents with ADHD: A randomized sham-controlled clinical trial. *JAMA Network Open, 9*(12), e2646972. https://doi.org/10.1001/jamanetworkopen.2026.46972"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "hpi",
+          "dys-tsle"
+        ],
+        "titre": "Élèves HPI : le seuil du 7e centile laisse passer des troubles de la lecture et de l'écrit",
+        "preuve": "floue",
+        "texte": "**À retenir :** chez des enfants à haut potentiel, le seuil diagnostique du DSM-5 (score sous le 7e centile) **sous-estime fortement** les troubles spécifiques de la lecture et de l'expression écrite.\n\n**Résultats :**\n- Avec les normes de la population générale, les épreuves repèrent bien le trouble chez les enfants non HPI, beaucoup moins chez les enfants doublement exceptionnels.\n- La lecture de texte et l'orthographe sont les épreuves les plus sensibles.\n- Des seuils propres aux enfants HPI, calculés par arbre de décision (**62e et 38e centiles**), augmentent la sensibilité en gardant une spécificité jugée satisfaisante.\n\n**Ce que ça change :** chez un·e élève HPI qui peine à lire ou à écrire, un score « dans la norme » n'exclut pas un trouble. L'écart avec son propre niveau intellectuel et la qualité de la lecture de texte comptent.\n\n**L'étude :** étude prospective francophone (France) auprès de **301 enfants de 7 à 16 ans** : 114 doublement exceptionnels (HPI + trouble des apprentissages), 71 HPI sans trouble et 116 non HPI avec trouble. Batteries de langage oral et écrit étalonnées en français.\n\n**Niveau de preuve :** faible : une seule étude, recrutement clinique, seuils alternatifs calculés et testés sur le même échantillon, texte intégral non lu.\n\n**Limites :**\n- Seuils non validés sur un échantillon indépendant : risque de surajustement, donc de surdiagnostic s'ils sont appliqués tels quels.\n- Recrutement en consultation : les enfants vus sont ceux pour qui on s'inquiétait déjà.\n- Date de mise en ligne et prénoms des auteur·es non vérifiés ; seules l'annonce de la revue et des extraits du résumé ont été lus.\n- Pas de données propres aux élèves allophones.\n\nLesecq, [initiale non vérifiée], et al. (2026). Revisiting identification thresholds of specific learning disorders (SLD) in gifted children (GC): A comparison of three groups: Twice-exceptional (TE) children, GC without SLD and non-GC with SLD. *Dyslexia, 32*(4), e70050. https://doi.org/10.1002/dys.70050"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tsa"
+        ],
+        "titre": "Ados autistes : pas plus d'écran, mais plus de jeu vidéo problématique",
+        "preuve": "floue",
+        "texte": "**À retenir :** à 15–16 ans, les adolescent·es autistes passent **autant de temps devant les écrans** que leurs pairs, mais obtiennent des scores plus élevés à un **questionnaire de jeu vidéo problématique**.\n\n**Résultats :**\n- Temps d'écran total et jeu en ligne à plusieurs : pas de différence significative.\n- Environ **1 heure de plus par jour** de télévision et de films, et près d'une heure de plus de jeux en solo.\n- Environ 40 minutes de moins par jour en appel vidéo et 30 minutes de moins sur les réseaux sociaux.\n- Plus de difficulté à limiter le temps de jeu et plus d'interférence avec les activités quotidiennes.\n\n**Ce que ça change :** avec un·e élève autiste qui joue beaucoup, la question utile est la perte de contrôle et l'empiètement sur le sommeil, l'école et les relations, pas la durée seule. Le jeu en solo peut aussi être un moyen de récupération ou un intérêt spécifique.\n\n**L'étude :** lettre de recherche à partir de la cohorte américaine ABCD : 11 746 enfants de 9–10 ans au départ, 9 273 adolescent·es de 15–16 ans à la 6e année (données 2022–2024), dont environ 200 autistes. Diagnostic d'autisme déclaré par les parents ; usage des écrans déclaré par les jeunes.\n\n**Niveau de preuve :** faible : données d'observation déclarées, petit groupe autiste, lettre de recherche lue seulement à travers le communiqué et la presse.\n\n**Limites :**\n- Texte non lu : effectif exact du groupe autiste, échelle utilisée et tailles d'effet non vérifiés.\n- Autisme sur simple déclaration parentale, sans évaluation clinique.\n- Pas de lien de cause à effet : le jeu peut être une conséquence de l'isolement autant qu'une cause.\n- Données en partie recueillies pendant ou après la pandémie ; population américaine.\n\nNagata, J. M., et al. (2026). Screen use behaviors in adolescents with autism spectrum disorder [Research letter]. *JAMA Pediatrics*. Mise en ligne le 30 novembre 2026 ; DOI non trouvé. Source consultée : communiqué de l'University of California, San Francisco (30 novembre 2026) et reprise HealthDay, https://www.medicinenet.com/teens_with_autism_more_vulnerable_obsessive_gaming/news.htm"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "Consensus mondial TDA/H 2026 : 252 conclusions, médicament efficace, pas de test diagnostique unique",
+        "preuve": "floue",
+        "texte": "**À retenir :** plus de 100 expert·es de 29 pays actualisent le consensus de la World Federation of ADHD avec **252 conclusions** fondées sur des méta-analyses ou de grandes cohortes.\n\n**Résultats :**\n- Le traitement médicamenteux est décrit comme sûr et efficace ; les traitements non médicamenteux aussi, avec un effet moins direct sur les symptômes.\n- Les facteurs génétiques expliquent **75 à 80 %** des différences de risque dans la population.\n- Une fois la génétique prise en compte, la prise de paracétamol ou d'antibiotiques pendant la grossesse n'augmente pas sensiblement le risque.\n- Aucun test, questionnaire ou examen d'imagerie ne suffit seul à poser le diagnostic.\n\n**Ce que ça change :** document de référence à citer face aux idées reçues (« trouble inventé », « causé par les écrans », « un scanner suffit »). Pour l'école, il confirme que les interventions non médicamenteuses ont leur place, avec des effets plus modestes.\n\n**L'étude :** synthèse d'expert·es sélectionnant les conclusions appuyées par des méta-analyses ou des études de très grand effectif ; mise à jour de la version 2021 (208 conclusions). Mise en ligne le 17 novembre 2026, communiqués des 24–25 novembre et 3 décembre.\n\n**Niveau de preuve :** faible pour ce que j'ai pu lire : la méthode est solide (conclusions adossées à des méta-analyses), mais seuls le résumé et des communiqués ont été consultés.\n\n**Limites :**\n- Texte intégral non lu : contenu exact des conclusions sur l'école et l'adolescence non vérifié.\n- Consensus d'expert·es : choix des études et formulations dépendent du groupe ; liens d'intérêts à vérifier dans l'article.\n- « 75–80 % » est une héritabilité de population : elle ne dit rien du poids des gènes chez un·e élève donné·e.\n- Publié fin novembre, hors de la semaine couverte.\n\nFaraone, S. V., et al. (2027). The World Federation of ADHD International Consensus Statement: 2026 update. *Neuroscience and Biobehavioral Reviews, 193*, 107083. Mise en ligne le 17 novembre 2026. PMID 43044899. DOI non vérifié."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**Si une famille demande votre avis sur un appareil de stimulation cérébrale pour le TDA/H, répondre qu'un essai randomisé récent ne montre pas d'effet sur la mémoire de travail.** Renvoyer vers le médecin ou le pédopsychiatre pour les traitements dont l'efficacité est établie. Réserve : l'essai est petit, il ne clôt pas la question de la recherche, mais ne fonde aucune recommandation pratique."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "hpi",
+          "dys-tsle"
+        ],
+        "texte": "**Pour un·e élève HPI qui évite l'écrit ou lit lentement malgré des scores « normaux », demander que le bilan logopédique compare ses résultats à son propre potentiel et analyse la lecture de texte et l'orthographe.** Appui : Lesecq et al. (2026). Réserve : les seuils alternatifs de l'étude ne sont pas validés ; c'est une piste à discuter avec la ou le logopédiste, pas un critère à appliquer."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**Avec un·e élève autiste qui joue beaucoup, faire porter l'entretien sur le contrôle et les effets (sommeil, devoirs, relations), pas sur le nombre d'heures.** Appui : Nagata et al. (2026), où le temps total ne diffère pas mais la perte de contrôle oui. Réserve : extrapolation d'une étude d'observation américaine ; aucun dispositif de prévention n'a été testé ici."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "transversal"
+        ],
+        "titre": "Loi sur l'école valaisanne : toujours aucune date de publication ni de référendum trouvée",
+        "texte": "Trois semaines après son adoption, aucune information sur la publication de la Loi sur l'école valaisanne ou sur un référendum n'a été trouvée.\n\nLe Grand Conseil l'a adoptée le 13 novembre 2026 par 103 voix contre 18 et 6 abstentions ; seule l'UDC s'y est opposée. La cantonalisation des directions de l'école obligatoire coûtera environ 10 millions de francs par an à l'État, selon la presse.\n\nStatut : sources secondaires (La Télé, bluewin, dépêches régionales) ; l'absence d'information ne signifie pas qu'aucune démarche n'est en cours. Bulletin officiel non consulté."
+      },
+      {
+        "section": "divergence",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "Traitements non médicamenteux du TDA/H : efficaces ou incertains ?",
+        "texte": "Le consensus 2026 qualifie les traitements non médicamenteux d'efficaces, alors que les méta-analyses en aveugle les jugent souvent incertains sur les symptômes.\n\n- **Consensus World Federation of ADHD (2026) :** efficaces, avec un effet moins direct sur les symptômes que le médicament.\n- **Méta-analyses avec évaluations en aveugle (Sonuga-Barke et al., 2013, flash du 1er décembre) :** l'effet sur les symptômes de base diminue fortement quand l'évaluateur ne connaît pas le traitement reçu.\n- **Essai tDCS de cette semaine :** le seul effet positif vient de parents probablement non aveugles, ce qui illustre le même problème.\n\nPoint clé : « efficace » peut viser le comportement, les relations ou les compétences parentales plutôt que les symptômes de base. Il faut toujours demander quel critère et qui l'a mesuré."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**« Les jeunes autistes sont accros aux écrans. »** L'étude de Nagata et al. ne trouve pas plus de temps d'écran ; elle trouve plus de difficulté à contrôler le jeu, sur un questionnaire déclaratif et un petit groupe."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« Le TDA/H est génétique à 80 %, donc l'environnement ne compte pas. »** L'héritabilité décrit des différences dans une population ; elle n'exclut ni l'effet de l'environnement ni celui des aides scolaires pour un·e élève."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« La tDCS améliore l'attention des enfants TDA/H. »** Les méta-analyses favorables reposent sur de petits essais ; le plus récent essai contre placebo ne trouve rien sur son critère principal."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "hpi",
+          "dys-tsle"
+        ],
+        "texte": "Texte intégral de Lesecq et al. (*Dyslexia*, 2026) : sensibilités exactes par épreuve, et validation des seuils alternatifs sur un autre échantillon."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "Conclusions du consensus World Federation of ADHD 2026 consacrées à l'école, à l'adolescence et aux aménagements, à lire dans le texte intégral."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "transversal"
+        ],
+        "texte": "Loi sur l'école valaisanne : publication au Bulletin officiel, délai référendaire de 90 jours et calendrier des ordonnances d'application."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "Texte de la lettre de recherche de Nagata et al. (*JAMA Pediatrics*) : effectif autiste exact, échelle de jeu problématique et tailles d'effet."
+      }
+    ]
   }
 ]
