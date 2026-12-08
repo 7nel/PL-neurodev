@@ -748,5 +748,17 @@
     "limites": "Je n'ai pas pu lire le résumé original ni le texte intégral (accès bloqué) : les chiffres viennent d'un compte rendu de recherche, à vérifier dans l'article. Une taille d'effet poolée large sur des études de petite taille, souvent non aveugles, est probablement gonflée ; on ignore l'hétérogénéité, le risque de biais et si le gain se maintient ou se transfère à la participation et à l'écriture. Article en ligne avant publication ; titre et liste complète des auteur·es non vérifiés.",
     "pratique": "Au CO, des séquences motrices courtes et régulières intégrées à la classe par l'enseignant·e sont plausibles, mais le gain porte sur la motricité mesurée, pas démontré sur l'écriture ou l'autonomie ; garder les aménagements (clavier, temps) en parallèle.",
     "source": "Pohjanvirta, [co-auteur·es non vérifié·es]. (2026). [Titre non vérifié ; méta-analyse des interventions motrices scolaires pour le TDC]. *Archives of Physical Medicine and Rehabilitation*. https://doi.org/10.1016/j.apmr.2026.06.004"
+  },
+  {
+    "date": "2026-12-08",
+    "themes": [
+      "dys-tsle"
+    ],
+    "titre": "Difficultés en maths : les interventions numériques ont un effet moyen, sans avantage des jeux vidéo",
+    "resume": "Rappel : les interventions numériques améliorent les performances en mathématiques (**effet moyen g/ES = 0,55**), sans avantage des jeux vidéo sur l'entraînement ou le tutorat numériques. Méta-analyse de 15 études randomisées (N = 1 073) d'enfants avec difficultés d'apprentissage des mathématiques, 2003–2019.",
+    "limites": "Hétérogénéité importante entre études ; population « difficultés en mathématiques », pas seulement dyscalculie diagnostiquée ; enfants d'âge préscolaire et primaire, donc peu de données au CO. Seul le résumé (abstract) a été lu, pas le texte intégral ; aucune publication plus récente n'a été vérifiée.",
+    "pratique": "Au CO, un outil numérique d'entraînement ciblé peut être un appui parmi d'autres, mais l'effet n'est pas démontré chez les 12–16 ans : à tester avec suivi des acquis de l'élève.",
+    "preuve": "floue",
+    "source": "Benavides-Varela, S., Zandonella Callegher, C., Fagiolini, B., Leo, I., Altoè, G., & Lucangeli, D. (2020). Effectiveness of digital-based interventions for children with mathematical learning difficulties: A meta-analysis. *Computers & Education, 157*, 103953. https://doi.org/10.1016/j.compedu.2020.103953"
   }
 ]
