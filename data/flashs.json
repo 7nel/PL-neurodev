@@ -760,5 +760,17 @@
     "pratique": "Au CO, un outil numérique d'entraînement ciblé peut être un appui parmi d'autres, mais l'effet n'est pas démontré chez les 12–16 ans : à tester avec suivi des acquis de l'élève.",
     "preuve": "floue",
     "source": "Benavides-Varela, S., Zandonella Callegher, C., Fagiolini, B., Leo, I., Altoè, G., & Lucangeli, D. (2020). Effectiveness of digital-based interventions for children with mathematical learning difficulties: A meta-analysis. *Computers & Education, 157*, 103953. https://doi.org/10.1016/j.compedu.2020.103953"
+  },
+  {
+    "date": "2026-12-10",
+    "themes": [
+      "tsa"
+    ],
+    "titre": "Harcèlement scolaire et TSA : 44 % de victimisation, nettement plus que chez leurs pairs",
+    "resume": "Rappel : parmi les jeunes autistes scolarisés, **44 % ont subi du harcèlement** (10 % en ont exercé, 16 % les deux), avec un risque de victimisation supérieur à celui des pairs au développement typique, surtout verbal. Revue systématique et méta-analyse de 17 études sur des jeunes d'âge scolaire avec TSA.",
+    "limites": "Les estimations varient fortement selon le pays, le type d'école, la source (élève, parent, enseignant) et la définition de la fréquence : le chiffre de 44 % n'est pas transposable tel quel au Valais. Études majoritairement transversales, donc pas de lien causal ; la période de publication couvre surtout des données anciennes. Seul le résumé (abstract) a été lu, pas le texte intégral ; aucune publication plus récente n'a été vérifiée.",
+    "pratique": "Au CO, interroger explicitement l'élève autiste sur les situations de harcèlement (récréations, trajets, messageries) plutôt qu'attendre un signalement spontané, et croiser les sources (élève, parents, enseignant·es).",
+    "preuve": "nuance",
+    "source": "Maïano, C., Normand, C. L., Salvas, M.-C., Moullec, G., & Aimé, A. (2016). Prevalence of school bullying among youth with autism spectrum disorders: A systematic review and meta-analysis. *Autism Research, 9*(6), 601–615. https://doi.org/10.1002/aur.1568"
   }
 ]
