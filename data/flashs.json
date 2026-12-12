@@ -760,5 +760,16 @@
     "pratique": "Au CO, un outil numérique d'entraînement ciblé peut être un appui parmi d'autres, mais l'effet n'est pas démontré chez les 12–16 ans : à tester avec suivi des acquis de l'élève.",
     "preuve": "floue",
     "source": "Benavides-Varela, S., Zandonella Callegher, C., Fagiolini, B., Leo, I., Altoè, G., & Lucangeli, D. (2020). Effectiveness of digital-based interventions for children with mathematical learning difficulties: A meta-analysis. *Computers & Education, 157*, 103953. https://doi.org/10.1016/j.compedu.2020.103953"
+  },
+  {
+    "date": "2026-12-12",
+    "themes": [
+      "tsa"
+    ],
+    "titre": "Interventions précoces en TSA : l'effet global s'efface quand on ne garde que les études à faible risque de biais",
+    "resume": "Rappel : dans la méta-analyse Project AIM, **les effets des interventions précoces sur les enfants autistes sont faibles à modérés, mais la preuve est jugée de faible qualité** : l'effet global ne se maintient pas dans les essais à faible risque de biais. Méta-analyse de 150 études (environ 6 240 enfants autistes de moins de 8 ans) ; publiée en 2020, pas une nouveauté.",
+    "limites": "Population de jeunes enfants (moins de 8 ans), non transposable telle quelle aux adolescents du CO. Mesures souvent rapportées par les parents, sans aveugle ; hétérogénéité des interventions. Chiffres rappelés de mémoire : ni résumé ni texte intégral n'ont pu être consultés ce jour (PubMed inaccessible), à revérifier à la source.",
+    "pratique": "Pour ta pratique au CO : rester prudente face aux promesses d'efficacité d'un programme et demander quelles mesures et quel risque de biais étayent les résultats avant d'en adopter un.",
+    "source": "Sandbank, M., Bottema-Beutel, K., Crowley, S., Cassidy, M., Dunham, K., Feldman, J. I., Crank, J., Albarran, S. A., Raj, S., Mahbub, P., & Woynaroski, T. G. (2020). Project AIM: Autism intervention meta-analysis for studies of young children. *Psychological Bulletin, 146*(1), 1–29. https://doi.org/10.1037/bul0000215"
   }
 ]
