@@ -771,5 +771,17 @@
     "limites": "Population de jeunes enfants (moins de 8 ans), non transposable telle quelle aux adolescents du CO. Mesures souvent rapportées par les parents, sans aveugle ; hétérogénéité des interventions. Chiffres rappelés de mémoire : ni résumé ni texte intégral n'ont pu être consultés ce jour (PubMed inaccessible), à revérifier à la source.",
     "pratique": "Pour ta pratique au CO : rester prudente face aux promesses d'efficacité d'un programme et demander quelles mesures et quel risque de biais étayent les résultats avant d'en adopter un.",
     "source": "Sandbank, M., Bottema-Beutel, K., Crowley, S., Cassidy, M., Dunham, K., Feldman, J. I., Crank, J., Albarran, S. A., Raj, S., Mahbub, P., & Woynaroski, T. G. (2020). Project AIM: Autism intervention meta-analysis for studies of young children. *Psychological Bulletin, 146*(1), 1–29. https://doi.org/10.1037/bul0000215"
+  },
+  {
+    "date": "2026-12-13",
+    "themes": [
+      "tdah"
+    ],
+    "titre": "TDA/H : les médicaments ont des effets moyens à grands, la plupart des approches non médicamenteuses une preuve de faible certitude",
+    "resume": "Une revue parapluie de 47 rapports méta-analytiques conclut que **les alpha-2 agonistes, amphétamines, atomoxétine, méthylphénidate et viloxazine réduisent les symptômes de TDA/H avec un effet moyen à grand (certitude modérée à élevée)**, alors que des approches non médicamenteuses comme la TCC montrent de grands effets mais avec une certitude faible. Revue parapluie sur enfants et adolescents ; publication récente repérée dans PubMed, non datée précisément.",
+    "limites": "Seul le résumé tel que rapporté par un moteur de recherche a été vu : ni texte intégral ni accès direct à PubMed (hôte bloqué), donc auteur·es, revue, DOI et chiffres détaillés non vérifiés. Une revue parapluie hérite des biais des méta-analyses incluses (chevauchement d'essais, évaluateurs non aveugles pour les approches non médicamenteuses), et ne dit rien du contexte scolaire ni des effets à long terme.",
+    "pratique": "Pour ta pratique au CO : ne pas opposer médication et approches éducatives ; le traitement relève du médecin, mais tu peux documenter en classe l'attention, l'impulsivité et les effets observés, et rester prudente face aux promesses d'interventions non médicamenteuses sans essai à évaluation en aveugle.",
+    "preuve": "floue",
+    "source": "[Auteur·es non vérifié·es]. (2025/2026). Benefits and harms of ADHD interventions: umbrella review and platform for shared decision making. [Revue non vérifiée]. https://pubmed.ncbi.nlm.nih.gov/41297970/"
   }
 ]
