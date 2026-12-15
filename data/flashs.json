@@ -783,5 +783,18 @@
     "pratique": "Pour ta pratique au CO : ne pas opposer médication et approches éducatives ; le traitement relève du médecin, mais tu peux documenter en classe l'attention, l'impulsivité et les effets observés, et rester prudente face aux promesses d'interventions non médicamenteuses sans essai à évaluation en aveugle.",
     "preuve": "floue",
     "source": "[Auteur·es non vérifié·es]. (2025/2026). Benefits and harms of ADHD interventions: umbrella review and platform for shared decision making. [Revue non vérifiée]. https://pubmed.ncbi.nlm.nih.gov/41297970/"
+  },
+  {
+    "date": "2026-12-15",
+    "themes": [
+      "transversal",
+      "tdah"
+    ],
+    "titre": "Entraînement des fonctions exécutives : un gain sur la tâche entraînée, pas sur les autres fonctions",
+    "resume": "Rappel : l'entraînement des fonctions exécutives améliore **la tâche entraînée (g = 0,44) mais pas les fonctions non entraînées (g = 0,11, non significatif)**. Méta-analyse d'essais expérimentaux menés chez des enfants (mémoire de travail, inhibition, flexibilité).",
+    "limites": "Rien de solide n'est paru ces 72 dernières heures, d'où ce rappel. Principale limite : peu d'études sur populations cliniques (TDA/H, TSA), donc transfert à ces élèves non établi ; certaines méta-analyses plus récentes sur de plus jeunes enfants nuancent l'absence de transfert. Chiffres issus du résumé et de sources secondaires, texte intégral non lu.",
+    "pratique": "Prudence avec les programmes d'entraînement cognitif isolés : privilégier des aides directement dans la tâche (structuration, étayage, routines) plutôt que d'attendre un transfert.",
+    "preuve": "nuance",
+    "source": "Kassai, R., Futo, J., Demetrovics, Z., & Takacs, Z. K. (2019). A meta-analysis of the experimental evidence on the near- and far-transfer effects among children's executive function skills. *Psychological Bulletin, 145*(2), 165–188. https://doi.org/10.1037/bul0000180"
   }
 ]
