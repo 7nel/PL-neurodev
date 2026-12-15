@@ -1973,5 +1973,152 @@
         "texte": "Texte de la lettre de recherche de Nagata et al. (*JAMA Pediatrics*) : effectif autiste exact, échelle de jeu problématique et tailles d'effet."
       }
     ]
+  },
+  {
+    "date_debut": "2026-12-08",
+    "date_fin": "2026-12-14",
+    "titre": "Semaine du 8 au 14 décembre 2026",
+    "essentiel": [
+      "**TDA/H : un programme de gestion des objectifs n'apporte rien de plus que les soins habituels.** Dans un essai randomisé auprès de 116 adolescent·es norvégien·nes, ni les fonctions exécutives ni les symptômes cotés par les parents ne s'améliorent davantage. Mesures parentales seulement et soins habituels déjà riches : l'essai ne dit rien d'un programme mené en classe.",
+      "**Élèves autistes avec TDA/H : bruit, imprévu et précipitation sont les stress scolaires les plus cités.** Les élèves les ont désignés eux-mêmes, avec des différences marquées d'un·e élève à l'autre. Petite étude (31 jeunes, Australie) : elle donne des pistes à vérifier avec chaque élève, pas une liste à appliquer à tous.",
+      "**Le Conseil fédéral formule 8 recommandations pour le TDAH, dont un soutien ciblé aux enseignant·es.** Le rapport du 25 novembre 2026 retient une prévalence de 5,9 % chez l'enfant et une prise en charge ambulatoire encore insuffisante. Recommandations non contraignantes : l'école relève des cantons, et aucune suite cantonale n'est annoncée."
+    ],
+    "items": [
+      {
+        "section": "etude",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDA/H à l'adolescence : un programme de gestion des objectifs n'ajoute rien aux soins habituels",
+        "preuve": "nuance",
+        "texte": "**À retenir :** chez **116 adolescent·es** avec un TDA/H, ajouter sept séances de groupe de *Goal Management Training* (GMT) aux soins habituels **n'améliore pas les fonctions exécutives** cotées par les parents.\n\n**Résultats :**\n- Critère principal (BRIEF-2, indice exécutif global, version parents) : pas de différence entre les groupes (**d = −0,14** ; p = 0,449).\n- Symptômes de TDA/H cotés par les parents : pas de différence (d = −0,27 ; p = 0,323), comme pour les autres critères secondaires (tous p > 0,10).\n- Participation élevée : 53 jeunes sur 59 (**89,8 %**) ont suivi au moins cinq séances sur sept.\n\n**Ce que ça change :** un court entraînement métacognitif en groupe, ajouté à un suivi pédopsychiatrique complet, ne justifie pas d'attendre un changement de l'organisation au quotidien. Le soutien des fonctions exécutives à l'école reste à construire dans le contexte (routines, agenda, consignes découpées).\n\n**L'étude :** essai randomisé contrôlé multicentrique et préenregistré (NCT05874791), mené en Norvège dans des services de pédopsychiatrie ambulatoire. Âge moyen 14,7 ans, 66 % de filles. GMT + soins habituels comparés aux soins habituels seuls, analyse en intention de traiter.\n\n**Niveau de preuve :** modéré : randomisation, préenregistrement et analyse en intention de traiter, mais critères rapportés par des parents qui savaient quel groupe suivait leur enfant, et un seul pays.\n\n**Limites :**\n- Comparaison à des soins habituels déjà riches : le gain ajouté pouvait être difficile à détecter ; l'essai ne teste pas le GMT seul.\n- Mesures parentales, sans aveugle ; aucune mesure d'enseignant·e ni de résultats scolaires rapportée dans le résumé.\n- Suivi limité à la fin de l'intervention selon les sources consultées.\n- Texte intégral non lu : résultats tirés du résumé (PubMed, PMC) ; auteur·es et revue non vérifiés directement.\n\n[Auteur·es non vérifié·es]. (2026). Goal Management Training for adolescents with ADHD: A multi-center randomized controlled effectiveness trial. *Research on Child and Adolescent Psychopathology* [revue déduite du préfixe DOI, à vérifier]. Mise en ligne le 18 novembre 2026 selon l'éditeur. https://doi.org/10.1007/s10802-026-01522-2"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tsa",
+          "tdah"
+        ],
+        "titre": "Élèves autistes avec TDA/H : bruit, imprévu et précipitation en tête des stress scolaires",
+        "preuve": "floue",
+        "texte": "**À retenir :** interrogé·es avec un tri de cartes, **31 élèves** à la fois autistes et avec un TDA/H désignent surtout le **bruit (ou le silence) de la classe, les tâches ennuyeuses, l'imprévu, les journées trop longues et le fait d'être pressé·es**.\n\n**Résultats :**\n- Les stresseurs se regroupent en cinq domaines : sensoriel, incertitude, exigences sociales, attention, organisation de l'école.\n- Les profils de stress varient fortement d'un·e élève à l'autre.\n- Selon la prépublication, les participant·es manquaient en moyenne environ **3,5 jours d'école par mois**.\n\n**Ce que ça change :** pour ces élèves, demander directement ce qui stresse, avec un support concret, donne une information que ni l'observation ni les parents ne fournissent. Les leviers cités (environnement sonore, annonce des changements, rythme) relèvent de l'organisation de la classe plus que de l'élève.\n\n**L'étude :** étude descriptive australienne avec un outil d'auto-évaluation par tri de cartes (*Student Stress Investigation*). 31 enfants et adolescent·es (âge moyen **12,2 ans**) avec un double diagnostic d'autisme et de TDA/H. Mise en ligne en décembre 2026 (la notice de l'éditeur indique le volume 2027).\n\n**Niveau de preuve :** faible : petit échantillon, pas de groupe de comparaison, analyse descriptive, texte intégral non lu.\n\n**Limites :**\n- Pas de comparaison avec des élèves autistes sans TDA/H, avec TDA/H seul ou sans diagnostic : on ne sait pas ce qui est propre au double diagnostic.\n- Recrutement probable de familles déjà concernées par l'absentéisme (titre de la prépublication) : profils peut-être plus sévères.\n- Élèves plus jeunes en moyenne que ceux du CO ; contexte scolaire australien.\n- Lu seulement à travers la notice de l'éditeur, la prépublication et un index bibliographique ; titre final et date exacte à vérifier.\n\nLee, J. Y. S., Simpson, K., et al. (2026). From the inside out: School stressors identified by autistic and ADHD (AuDHD) students. *Journal of Research in Special Educational Needs*. https://doi.org/10.1111/1471-3802.70192"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tsa",
+          "transversal"
+        ],
+        "titre": "Évaluation d'autisme négative : la plupart repartent avec un autre diagnostic",
+        "preuve": "floue",
+        "texte": "**À retenir :** sur **121 adolescent·es et adultes** évalué·es pour un autisme sans en remplir les critères, la plupart reçoivent **d'autres diagnostics DSM-5 (2,2 en moyenne)**, surtout neurodéveloppementaux, anxieux et dépressifs.\n\n**Résultats :**\n- Les troubles neurodéveloppementaux sont les diagnostics alternatifs les plus fréquents, devant l'anxiété et la dépression.\n- Les présentations sont très variées, psychiatriques et neurodéveloppementales.\n- Les auteur·es soulignent que ces personnes gardent souvent des difficultés fonctionnelles qui demandent un suivi.\n\n**Ce que ça change :** une évaluation qui conclut « pas d'autisme » ne veut pas dire « pas de besoin ». Pour un·e élève dans ce cas, les aménagements se fondent sur les difficultés observées et sur les autres diagnostics posés.\n\n**L'étude :** revue rétrospective de dossiers dans un centre universitaire spécialisé (États-Unis). Personnes de 16 ans et plus, premières consultations entre janvier 2017 et novembre 2022. Âge moyen 28,1 ans (ÉT 12,3), 57 % d'hommes, 82 % de personnes blanches.\n\n**Niveau de preuve :** faible : étude rétrospective d'un seul centre, sans groupe de comparaison, majoritairement des adultes.\n\n**Limites :**\n- Majorité d'adultes : la part des 16–18 ans n'est pas connue dans les sources consultées.\n- Un seul centre spécialisé : les personnes adressées ne représentent pas les élèves repéré·es à l'école.\n- Répartition exacte des diagnostics non vérifiée (texte intégral non lu, résumé seulement).\n- Revue identifiée par l'identifiant de l'article (*Research in Developmental Disabilities*, volume 179) ; une source secondaire la rattache à une autre revue. Auteur·es non vérifié·es.\n\n[Auteur·es non vérifié·es]. (2026). Diagnostic outcomes of adolescents and adults presenting for an autism evaluation who do not meet criteria for autism: A retrospective chart review. *Research in Developmental Disabilities, 179* [revue et volume à vérifier]. https://www.sciencedirect.com/science/article/abs/pii/S0891422226002234"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDA/H chez les femmes : antidépresseurs en hausse avant le diagnostic, en baisse après le traitement",
+        "preuve": "nuance",
+        "texte": "**À retenir :** chez **6 068 Australiennes** qui commencent un traitement du TDA/H, la part sous antidépresseurs **monte de 24,9 % à 33,3 %** les deux années précédentes, puis antidépresseurs et anxiolytiques diminuent après le début du traitement.\n\n**Résultats :**\n- Avant le traitement du TDA/H : hausse progressive des prescriptions d'antidépresseurs.\n- Après : baisse immédiate ou progressive, nette pour les antidépresseurs et les anxiolytiques.\n- En fin de suivi, près d'**une femme sur trois** reçoit encore des antidépresseurs.\n\n**Ce que ça change :** cela soutient l'idée qu'un TDA/H peut rester longtemps caché derrière de l'anxiété ou une humeur dépressive chez les filles et les femmes. Pour une adolescente qui cumule anxiété et difficultés d'attention durables, l'hypothèse d'un TDA/H mérite d'être posée au réseau de soins.\n\n**L'étude :** étude de registre sur les délivrances nationales de médicaments en Australie. Femmes ayant commencé un traitement du TDA/H entre 2013 et 2022, comparaison des deux années avant et après le début. Équipe de l'University of Western Australia.\n\n**Niveau de preuve :** modéré : très grand effectif et données exhaustives, mais étude d'observation sans diagnostics cliniques ni groupe de comparaison, dans un seul pays.\n\n**Limites :**\n- Données de délivrance seulement : on ne sait pas pourquoi les prescriptions changent (amélioration, arrêt, changement de médecin).\n- Ne prouve pas que les diagnostics antérieurs étaient faux : anxiété et dépression accompagnent souvent le TDA/H.\n- Femmes adultes : extrapolation aux adolescentes non testée.\n- Texte intégral non lu : chiffres tirés du communiqué universitaire et de la presse.\n\nRussell, D., et al. (2026). Unmasking ADHD [titre complet non vérifié]. *The British Journal of Psychiatry*. https://doi.org/10.1192/bjp.2026.10874"
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tsa",
+          "tdah"
+        ],
+        "texte": "**Avec un·e élève autiste et TDA/H qui décroche, faire trier par l'élève des cartes de situations scolaires (bruit, changements, attente, travail en groupe) pour repérer ses propres stresseurs, puis ajuster un ou deux éléments de la classe.** Appui : Lee et al. (2026), où les élèves désignent surtout le bruit, l'imprévu et la précipitation, avec de grandes différences individuelles. Réserve : petite étude descriptive ; l'effet de ces ajustements sur la présence à l'école n'a pas été testé."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**Pour un·e élève avec un TDA/H, travailler l'organisation dans la tâche (agenda tenu en classe, étapes écrites, rappels) plutôt que compter sur un programme d'entraînement suivi ailleurs.** Appui : l'essai norvégien sur le *Goal Management Training* (2026), sans bénéfice ajouté sur les fonctions exécutives au quotidien. Réserve : extrapolation ; l'essai compare à des soins déjà intensifs et ne teste aucun soutien en classe."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah",
+          "transversal"
+        ],
+        "texte": "**Chez une élève suivie pour de l'anxiété ou une humeur dépressive, noter et transmettre au réseau les difficultés d'attention et d'organisation qui persistent quand l'humeur va mieux.** Appui : Russell et al. (2026), où le traitement du TDA/H précède une baisse des antidépresseurs chez des femmes adultes. Réserve : étude d'observation chez des adultes ; l'enseignant·e signale, le diagnostic relève du médecin."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDAH : le Conseil fédéral recommande un soutien ciblé aux enseignant·es, sans mesure contraignante",
+        "texte": "Le Conseil fédéral a adopté le 25 novembre 2026 son rapport sur le TDAH (postulat Feri 23.3526), qui constate une prise en charge ambulatoire encore insuffisante.\n\nLe rapport retient une prévalence de **5,9 % chez l'enfant** et de 2,5 % chez l'adulte et s'appuie sur une étude de base du bureau BASS (2025). Selon la presse spécialisée, il formule **huit recommandations**, dont une information fondée sur les preuves destinée aux enseignant·es, employeurs et parents, des offres de conseil accessibles et si possible gratuites, une ligne directrice nationale pour le diagnostic et le traitement, et un parcours de soins par paliers. Pour l'école : conseil spécialisé, mentorat, formation continue et structures de soutien dans l'établissement. La Confédération se dit peu compétente : l'offre pédago-thérapeutique relève des cantons, dans le cadre du concordat sur la pédagogie spécialisée.\n\nStatut : rapport officiel (source primaire, PDF de l'OFSP) repéré mais non lu en entier ; liste des recommandations tirée de sources secondaires (Medinside, NZZ). Aucune réaction du Valais ni de la CIIP trouvée."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "transversal"
+        ],
+        "titre": "Loi sur l'école valaisanne : un mois après le vote, toujours pas de date de publication trouvée",
+        "texte": "Aucune publication de la Loi sur l'école valaisanne au Bulletin officiel ni aucun lancement de référendum n'a été trouvé au 14 décembre 2026.\n\nLe Grand Conseil l'a adoptée le 13 novembre 2026 (103 voix contre 18, 6 abstentions) ; elle remplace la loi sur l'instruction publique de 1962. Le délai référendaire de 90 jours ne court qu'à partir de la publication.\n\nStatut : sources secondaires (presse régionale) ; Bulletin officiel et Recueil officiel non consultés directement."
+      },
+      {
+        "section": "divergence",
+        "themes": [
+          "tdah",
+          "tsa"
+        ],
+        "titre": "Entraîner les fonctions exécutives : un gain en séance, rarement au quotidien",
+        "texte": "Les programmes d'entraînement des fonctions exécutives donnent des résultats contrastés selon ce que l'on mesure.\n\n- **Essai norvégien GMT (2026, adolescent·es TDA/H) :** aucun gain ajouté sur les fonctions exécutives au quotidien cotées par les parents.\n- **Unstuck and On Target (Kenworthy et al., 2014, flash du 6 décembre) :** amélioration de la flexibilité et de la planification chez des enfants autistes, avec un programme intégré à l'école.\n- **Méta-analyses sur le TDA/H (flash du 13 décembre) :** preuve de faible certitude pour la plupart des approches non médicamenteuses.\n\nPoint clé : les programmes qui agissent dans le contexte de vie (classe, routines) semblent mieux transférer que les séances isolées, mais les populations, âges et mesures diffèrent trop pour trancher."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« Beaucoup de femmes traitées pour dépression avaient en réalité un TDA/H. »** L'étude de Russell et al. montre une évolution des prescriptions, pas des diagnostics erronés ; anxiété et dépression accompagnent souvent un TDA/H réel."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**« Si l'évaluation dit ‹ pas d'autisme ›, l'élève n'a pas de trouble. »** Dans la revue de dossiers de 2026, la plupart des personnes non diagnostiquées reçoivent d'autres diagnostics, mais l'étude porte surtout sur des adultes et un seul centre."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« Le consensus mondial 2026 recommande désormais l'exercice physique contre le TDA/H. »** La presse le présente comme un complément recommandé ; le niveau de preuve exact de cette conclusion n'a pas été vérifié dans le texte."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "Texte intégral du rapport du Conseil fédéral sur le TDAH (postulat 23.3526) et suites éventuelles dans les cantons romands et à la CIIP, notamment pour la formation continue des enseignant·es."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "Séminaire *The Lancet* « Autism » (Lord et al., mis en ligne le 3 décembre 2026) : état des connaissances sur le diagnostic, les interventions et les troubles associés, non encore lu."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "Étude scandinave sur plus de 3,6 millions d'enfants, présentée par la presse comme rassurante sur les traitements du TDA/H pendant la grossesse : source primaire et date de publication non identifiées."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "transversal"
+        ],
+        "texte": "Publication de la Loi sur l'école valaisanne au Bulletin officiel et début du délai référendaire de 90 jours."
+      }
+    ]
   }
 ]
