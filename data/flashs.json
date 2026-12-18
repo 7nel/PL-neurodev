@@ -807,5 +807,18 @@
     "limites": "Revue narrative d'experts, sans effectif ni méta-analyse : elle synthétise des travaux, elle ne teste rien. Contenu rappelé de mémoire : ni l'abstract ni le texte intégral n'ont pu être relus (accès à PubMed et aux éditeurs bloqué dans cette session) ; référence à vérifier avant tout usage. La recherche web n'a trouvé aucune étude récente suffisamment solide.",
     "pratique": "Pour ta pratique au CO, un profil de lecture faible peut relever de plusieurs facteurs (phonologie, langage oral, attention) : évaluer ces dimensions avant de conclure, plutôt que de chercher un seuil net.",
     "source": "Snowling, M. J., Hulme, C., & Nation, K. (2020). Defining and understanding dyslexia: Past, present and future. *Oxford Review of Education, 46*(4), 501–513. https://doi.org/10.1080/03054985.2020.1765756 (référence non revérifiée)"
+  },
+  {
+    "date": "2026-12-18",
+    "themes": [
+      "tdl-tdc",
+      "tdah"
+    ],
+    "titre": "TDL et TDA/H : le TDL n'accélère pas les symptômes de TDA/H, mais s'associe à plus de nouveaux diagnostics",
+    "resume": "Chez des enfants de 6 à 10 ans, **le statut TDL n'accélère pas la progression des symptômes de TDA/H, mais il est associé à davantage de nouveaux diagnostics de TDA/H**. Étude longitudinale d'environ 90 enfants (Redmond et collègues, *American Journal of Speech-Language Pathology*, décembre 2026).",
+    "limites": "Limite principale : seule une description secondaire de l'étude a été lue (résumé de moteur de recherche) ; abstract et texte intégral n'ont pas pu être consultés, donc effectif, mesures et tailles d'effet ne sont pas vérifiés. Étude observationnelle, tranche 6–10 ans (pas d'adolescents), association sans lien causal établi ; un diagnostic de TDA/H peut aussi refléter la difficulté à évaluer l'attention chez un enfant dont le langage est atteint.",
+    "pratique": "Chez un élève avec TDL, prévoir une observation de l'attention et de l'activité en classe dans la durée, sans conclure à un TDA/H sur un seul bilan ; à confronter avec le dossier logopédique et psychologique.",
+    "preuve": "floue",
+    "source": "Redmond, S. M., et al. (2026). The impact of developmental language disorder (DLD) on the progression of children's symptoms of attention-deficit/hyperactivity disorder (ADHD) and the emergence of ADHD + DLD comorbidity. *American Journal of Speech-Language Pathology*. https://doi.org/10.1044/2026_AJSLP-26-00201 [co-auteur·es, volume et pages non vérifiés]"
   }
 ]
