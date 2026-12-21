@@ -831,5 +831,17 @@
     "limites": "Seul le résumé indexé (extrait de moteur de recherche) a été lu, pas l'article : ampleur des effets, mesures et limites non vérifiées. Essai mené aux États-Unis, programme multicomposant : on ne sait pas quel élément agit ; transfert au CO valaisan non établi. Aucune publication solide nouvelle trouvée sur 24–72 h.",
     "pratique": "S'inspirer prudemment de la logique du programme (objectifs individuels explicites, travail avec les familles) pour les projets d'élèves autistes en classe ressource, sans l'importer comme paquet.",
     "source": "Hume, K., et al. (2021). Efficacy of a school-based comprehensive intervention program for adolescents with autism [revue, volume, pages et DOI non vérifiés ; essai CSESA, Univ. of North Carolina, FPG Child Development Institute]. https://fpg.unc.edu/publications/efficacy-school-based-comprehensive-intervention-program-adolescents-autism"
+  },
+  {
+    "date": "2026-12-21",
+    "themes": [
+      "tdah"
+    ],
+    "titre": "TDA/H : extra-temps, pauses, debout et espace calme n'améliorent ni comportement ni quiz",
+    "resume": "**Aucun des quatre aménagements testés (temps supplémentaire, pauses fréquentes, travail debout, espace peu distrayant) n'a amélioré le comportement ou les résultats aux quiz** ; les interventions comportementales ont réduit les infractions aux règles de **37 %**, le méthylphénidate de **61 %**. Essai randomisé en croisement, environ 255–280 enfants TDA/H (maternelle–6e primaire), classes d'un programme d'été.",
+    "limites": "Limite principale : contexte d'un programme d'été structuré, enfants probablement à TDA/H modéré à sévère, mesures quotidiennes seulement (pas d'effet à long terme, ni sur l'anxiété ou la fatigue). Effectif rapporté de façon discordante selon les médias (235, 255 ou 280) ; je n'ai lu que des comptes rendus de presse, pas l'abstract ni le texte intégral, et le DOI n'est pas vérifié sur la source primaire.",
+    "pratique": "Avant d'accorder systématiquement du temps supplémentaire à un élève TDA/H, en vérifier l'effet réel sur sa production et ne pas le présumer ; viser plutôt des soutiens comportementaux explicites, sans conclure pour des adolescents de CO, non étudiés ici.",
+    "preuve": "floue",
+    "source": "Fabiano, G. A., Merrill, B. M., Hayes, R. F., et al. (2026). Attention-deficit/hyperactivity disorder accommodations, behavior therapy, and stimulant medication: A randomized clinical trial. *JAMA Pediatrics*. https://doi.org/10.1001/jamapediatrics.2026.5973 (références et DOI d'après la presse, à vérifier)"
   }
 ]
