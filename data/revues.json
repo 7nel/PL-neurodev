@@ -2120,5 +2120,168 @@
         "texte": "Publication de la Loi sur l'école valaisanne au Bulletin officiel et début du délai référendaire de 90 jours."
       }
     ]
+  },
+  {
+    "date_debut": "2026-12-15",
+    "date_fin": "2026-12-21",
+    "titre": "Semaine du 15 au 21 décembre 2026",
+    "essentiel": [
+      "**Quatre aménagements courants n'améliorent ni le comportement ni les résultats d'enfants TDA/H.** Dans un essai randomisé (environ 280 enfants), seuls la thérapie comportementale et le méthylphénidate réduisent les infractions aux règles. Programme d'été, élèves de primaire et aménagements standardisés : l'essai ne juge pas un aménagement individualisé au CO.",
+      "**Plus de symptômes de TDA/H annoncent un recul ultérieur de la compréhension écrite.** Chez environ 2 000 élèves finlandais suivis de la 1re à la 9e année, ce lien ne se retrouve ni pour la fluence ni pour le calcul. Étude d'observation lue à travers une notice : le mécanisme attentionnel reste une hypothèse.",
+      "**Plus d'une vidéo TikTok francophone sur deux consacrée au TDAH contient des erreurs majeures.** C'est le cas de 41 % des vidéos sur l'autisme et la dyslexie, et les vidéos fiables n'ont pas plus d'audience. Prépublication sur 109 vidéos seulement : elle décrit les premiers résultats de recherche, pas toute la plateforme."
+    ],
+    "items": [
+      {
+        "section": "etude",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDA/H : temps supplémentaire, pauses, travail debout et espace calme sans effet mesurable",
+        "preuve": "nuance",
+        "texte": "**À retenir :** chez environ **280 enfants avec un TDA/H**, aucun des quatre aménagements testés (temps supplémentaire, pauses fréquentes, bureau debout, espace peu distrayant) **n'améliore le comportement ni les résultats aux exercices**, même associé à un traitement.\n\n**Résultats :**\n- Aucun aménagement n'a d'effet significatif, seul ou combiné à la thérapie comportementale ou au méthylphénidate.\n- La thérapie comportementale réduit les infractions aux règles d'environ **37 %**, le méthylphénidate d'environ **61 %** (chiffres de presse, repris du flash du 21 décembre).\n- Selon une synthèse, le temps supplémentaire ralentit le rythme de travail d'environ 11 %.\n\n**Ce que ça change :** accorder un aménagement ne garantit pas qu'il aide. L'effet se vérifie élève par élève, sur sa production réelle. Les soutiens comportementaux explicites ont, eux, un effet mesuré.\n\n**L'étude :** essai randomisé en croisement mené par l'équipe de G. A. Fabiano (Florida International University), dans les classes structurées d'un programme d'été. Enfants de l'école enfantine à la 6e année (système américain), mesures répétées au jour le jour. Chaque enfant passe par les différentes conditions.\n\n**Niveau de preuve :** modéré : randomisation et effectif conséquent, mais contexte artificiel (programme d'été), mesures à court terme et résultats lus à travers des communiqués seulement.\n\n**Limites :**\n- Aménagements standardisés, attribués sans analyse des besoins de chaque enfant : l'essai ne teste pas un aménagement individualisé (critique d'une ergothérapeute scolaire, 14 décembre 2026).\n- Enfants de primaire, probablement à TDA/H modéré à sévère : extrapolation aux adolescent·es du CO non testée.\n- Effets à long terme, anxiété, fatigue et vécu de l'élève non mesurés.\n- Texte intégral et résumé non lus : effectif (235, 255 ou 280 selon les médias), chiffres et date de mise en ligne (novembre 2026 selon une synthèse) à vérifier.\n\nFabiano, G. A., Merrill, B. M., Hayes, R. F., et al. (2026). Attention-deficit/hyperactivity disorder accommodations, behavior therapy, and stimulant medication: A randomized clinical trial. *JAMA Pediatrics*. https://doi.org/10.1001/jamapediatrics.2026.5973 (DOI repris du flash du 21 décembre, non vérifié sur la source primaire)"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdah",
+          "dys-tsle"
+        ],
+        "titre": "TDA/H : les symptômes précèdent un recul de la compréhension écrite, pas de la fluence",
+        "preuve": "nuance",
+        "texte": "**À retenir :** chez environ **2 000 élèves finlandais** suivis de 7 à 16 ans, des symptômes de TDA/H plus élevés que d'habitude **prédisent un recul ultérieur de la compréhension écrite**, mais pas de la fluence de lecture ni du calcul.\n\n**Résultats :**\n- À plusieurs moments du suivi, les symptômes d'inattention et d'hyperactivité précèdent une baisse de la compréhension écrite (effets croisés intra-individuels).\n- Au niveau intra-individuel, les symptômes ne sont liés ni à la fluence de lecture ni à l'arithmétique.\n- Entre élèves, les compétences scolaires sont plus faibles quand les symptômes sont élevés, surtout ceux cotés par les enseignant·es.\n\n**Ce que ça change :** chez un·e élève avec un TDA/H, une lecture fluide ne garantit pas la compréhension. Les auteur·es l'expliquent par l'attention soutenue qu'exige la compréhension d'un texte. Ce sont donc la compréhension et sa surveillance qui méritent un soutien ciblé.\n\n**L'étude :** cohorte longitudinale finlandaise, de la 1re à la 9e année (7–16 ans). Modèles en panel croisé à intercept aléatoire, qui séparent les différences stables entre élèves des variations propres à chaque élève. Symptômes cotés par les enseignant·es (1re–4e) puis par les élèves (6e–9e).\n\n**Niveau de preuve :** modéré : grand échantillon, suivi long et analyse adaptée à la question de la direction, mais étude d'observation, sans lien causal établi.\n\n**Limites :**\n- Lu seulement à travers une page d'indexation et la prépublication : tailles d'effet, auteur·es et version finale non vérifiés.\n- Changement d'informateur en cours de route (enseignant·es puis élèves) : les mesures du début et de la fin ne sont pas strictement comparables.\n- Pas de diagnostic clinique : symptômes cotés en population générale.\n- Contexte scolaire finlandais (langue transparente) ; transfert à des élèves allophones non étudié.\n\n[Auteur·es non vérifié·es]. (2026). ADHD symptoms and learning difficulties: Co-occurrence and directionality from Grades 1 to 9. *Journal of Child Psychology and Psychiatry*. https://doi.org/10.1111/jcpp.70244 (DOI déduit de l'identifiant d'une page d'indexation, à vérifier) ; prépublication : https://doi.org/10.31234/osf.io/rvd9q"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdah",
+          "tsa"
+        ],
+        "titre": "Réseaux sociaux : le lien avec les symptômes est plus fort chez les ados aux traits TDA/H ou autistiques",
+        "preuve": "nuance",
+        "texte": "**À retenir :** chez des adolescent·es suivi·es chaque année (jusqu'à **10 155 jeunes**), les périodes d'usage problématique des réseaux sociaux coïncident avec plus de symptômes, et **ce lien est plus fort quand les symptômes de TDA/H ou les traits autistiques étaient élevés au départ**.\n\n**Résultats :**\n- Quand un·e jeune a un usage plus problématique que d'habitude, ses symptômes intériorisés (anxiété, humeur) et extériorisés (opposition, agressivité) sont plus élevés dans la même période.\n- Ce lien augmente avec les symptômes précoces de TDA/H (interactions rapportées **β = 0,12** pour les symptômes intériorisés, 0,15 pour les extériorisés).\n- Les traits autistiques précoces renforcent aussi ce lien ; le coefficient n'a pas pu être lu.\n\n**Ce que ça change :** chez un·e élève avec un TDA/H ou des traits autistiques, une période d'usage difficile des réseaux sociaux mérite d'être repérée en même temps qu'une dégradation de l'humeur ou du comportement. L'étude ne dit pas lequel entraîne l'autre.\n\n**L'étude :** cohorte américaine ABCD (Adolescent Brain Cognitive Development). Symptômes de TDA/H et traits autistiques mesurés à 1 an de suivi ; usage problématique et symptômes rapportés par les parents mesurés chaque année de 2 à 7 ans de suivi. Analyses intra-individuelles. Notice PubMed datée du 17 décembre 2026.\n\n**Niveau de preuve :** modéré : très grand échantillon et suivi annuel, mais étude d'observation, associations concomitantes et symptômes rapportés par les parents.\n\n**Limites :**\n- Associations dans la même période : la direction (usage → symptômes ou l'inverse) n'est pas établie.\n- Symptômes cotés par les parents ; usage problématique déclaré, sans mesure objective.\n- Population américaine ; traits mesurés en population générale, sans diagnostic.\n- Résumé lu en partie seulement (extrait de notice) ; auteur·es et revue non vérifiés directement.\n\n[Auteur·es non vérifié·es]. (2026). Early ADHD symptoms and autistic traits moderate within-person associations between problematic social media use and adolescent psychopathology. *Psychiatry Research* (revue d'après une indexation, à vérifier). PMID 43216427. https://pubmed.ncbi.nlm.nih.gov/43216427"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdah",
+          "tsa",
+          "dys-tsle"
+        ],
+        "titre": "TikTok francophone : 56 % des vidéos sur le TDAH contiennent des erreurs majeures",
+        "preuve": "floue",
+        "texte": "**À retenir :** sur **109 vidéos TikTok en français** (plus de 66 millions de vues), **56 % des vidéos sur le TDAH** et 41 % de celles sur l'autisme et sur la dyslexie sont jugées de qualité « très » ou « plutôt » mauvaise, en raison d'inexactitudes majeures.\n\n**Résultats :**\n- TDAH : 56 % de vidéos de mauvaise qualité ; autisme : 41 % ; dyslexie : 41 %.\n- Pour les trois troubles, **les vidéos de meilleure qualité n'obtiennent ni plus de vues ni plus d'interactions**.\n- Les proportions sont proches de celles des études en anglais (40–55 % de vidéos inexactes sur l'autisme ou le TDAH).\n\n**Ce que ça change :** une partie de ce que les élèves savent (ou croient savoir) du TDAH, de l'autisme et de la dyslexie vient de contenus erronés. En psycho-éducation, partir de ces vidéos et les confronter aux connaissances établies peut être plus utile que de les ignorer.\n\n**L'étude :** évaluation de la qualité de l'information par des expert·es (clinicien·nes). Vidéos repérées par mots-clés, parmi les premiers résultats proposés par TikTok pour chaque trouble. Équipe française (Cordonier, Guégan, Bronner et al., selon une source secondaire).\n\n**Niveau de preuve :** faible : prépublication non relue par les pairs, petit échantillon de vidéos, résumé seulement.\n\n**Limites :**\n- Les premiers résultats d'une recherche ne représentent pas l'ensemble des contenus vus par un·e adolescent·e, que l'algorithme personnalise.\n- Prépublication (version 2) : résultats susceptibles de changer après relecture.\n- Grille d'évaluation, nombre d'évaluateur·trices et accord inter-juges non vérifiés.\n- Auteur·es tiré·es d'une source secondaire ; texte intégral non lu.\n\nCordonier, Guégan, Bronner, et al. [initiales et liste complète des auteur·es non vérifiées]. (2026). *Evaluating information quality in French-language TikTok videos on autism, attention-deficit/hyperactivity disorder, and dyslexia* [Prépublication, version 2 ; titre exact à vérifier]. OSF. https://doi.org/10.31235/osf.io/jmx8k_v2 ; aussi sur HAL : https://hal.science/hal-05413157v1"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "di-tsaf",
+          "tdah"
+        ],
+        "titre": "TSAF : plus de huit enfants sur dix ont au moins un autre trouble neurodéveloppemental",
+        "preuve": "floue",
+        "texte": "**À retenir :** chez des enfants de familles de militaires américains avec un TSAF, **84,6 % ont au moins un autre trouble neurodéveloppemental** et environ **deux sur trois un TDA/H**.\n\n**Résultats :**\n- Près de la moitié cumulent trois catégories ou plus de troubles neurodéveloppementaux associés.\n- Les garçons ont plus de risques d'avoir un trouble associé.\n- Les enfants sous tutelle, placés ou en préadoption, déjà plus souvent diagnostiqués TSAF, ont aussi plus souvent des troubles associés.\n\n**Ce que ça change :** chez un·e élève avec un TSAF connu, un TDA/H ou un autre trouble associé est la règle plutôt que l'exception. Pour un·e élève placé·e avec un profil TDA/H atypique, l'hypothèse d'une exposition prénatale à l'alcool mérite d'être transmise au réseau de soins, sans la poser soi-même.\n\n**L'étude :** analyse de données de facturation du système de santé militaire américain (2016–2023). Enfants à charge de militaires avec un diagnostic de TSAF ; recherche des diagnostics neurodéveloppementaux associés et de leurs facteurs (sexe, grade, statut de garde). Article annoncé dans *Scientific Reports* le 18 décembre 2026.\n\n**Niveau de preuve :** faible : données administratives (codes de facturation), population particulière, chiffres lus dans la prépublication seulement.\n\n**Limites :**\n- Le TSAF est sous-diagnostiqué dans ce système de santé : les enfants repérés sont probablement les plus atteints, ce qui gonfle les taux de troubles associés.\n- Codes de diagnostic, sans évaluation clinique standardisée.\n- Chiffres tirés de la prépublication (Research Square) : non vérifiés dans la version publiée ; auteur·es non vérifié·es.\n- Familles de militaires américains : transfert au contexte suisse non établi.\n\n[Auteur·es non vérifié·es]. (2026). Co-occurring neurodevelopmental disorders in military-connected children with fetal alcohol spectrum disorders, 2016–2023. *Scientific Reports*. https://www.nature.com/articles/s41598-026-84249-w ; prépublication : https://www.researchsquare.com/article/rs-10396064/v1"
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**Pour un aménagement accordé à un·e élève avec un TDA/H (temps supplémentaire, pauses, place isolée), comparer sur quelques semaines sa production avec et sans l'aménagement, puis garder ce qui aide vraiment.** Appui : Fabiano et al. (2026), où quatre aménagements standardisés n'ont aucun effet mesurable, contrairement aux soutiens comportementaux. Réserve : essai mené chez des enfants de primaire en programme d'été ; un aménagement peut aussi réduire le stress, ce que l'essai n'a pas mesuré."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah",
+          "dys-tsle"
+        ],
+        "texte": "**Avec un·e élève avec un TDA/H qui lit de façon fluide, vérifier la compréhension à chaque texte (questions intercalées, texte découpé, reformulation orale).** Appui : la cohorte finlandaise (2026), où les symptômes de TDA/H précèdent un recul de la compréhension écrite mais pas de la fluence. Réserve : étude d'observation ; l'effet de ces étayages sur la compréhension n'a pas été testé dans cette étude."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah",
+          "tsa",
+          "dys-tsle",
+          "transversal"
+        ],
+        "texte": "**En groupe de compétences socio-émotionnelles, analyser avec les élèves une courte vidéo TikTok sur le TDAH, l'autisme ou la dyslexie : qui parle, sur quoi s'appuie l'affirmation, est-ce que cela vaut pour tout le monde ?** Appui : la prépublication française (2026), où 41 à 56 % des vidéos contiennent des erreurs majeures et où les vidéos fiables n'ont pas plus d'audience. Réserve : hypothèse non testée ; ne pas disqualifier le vécu d'un·e élève qui se reconnaît dans une vidéo."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah",
+          "tsa"
+        ],
+        "texte": "**Quand l'humeur ou le comportement d'un·e élève avec un TDA/H ou des traits autistiques se dégrade, demander aussi comment se passe son usage des réseaux sociaux en ce moment.** Appui : la cohorte ABCD (2026), où usage problématique et symptômes vont de pair, plus fortement chez ces jeunes. Réserve : association sans direction établie ; l'usage peut être une conséquence du mal-être autant qu'une cause."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "transversal"
+        ],
+        "titre": "Loi sur l'école valaisanne : à la veille des fêtes, toujours aucune publication ni référendum trouvés",
+        "texte": "Aucune publication de la Loi sur l'école valaisanne (LEV) au Bulletin officiel ni aucun lancement de référendum n'a été trouvé au 21 décembre 2026.\n\nLe Grand Conseil l'a adoptée en seconde lecture le 13 novembre 2026 (103 voix contre 18, 6 abstentions). Elle prévoit notamment la cantonalisation des directions de l'école obligatoire et environ 10 millions de francs de dépenses supplémentaires pour l'État. Le délai référendaire de 90 jours ne court qu'à partir de la publication.\n\nStatut : sources secondaires (presse régionale, novembre 2026) ; Bulletin officiel non consultable depuis cette session. Aucune autre actualité romande ou valaisanne sur l'enseignement spécialisé n'a été repérée pour la semaine."
+      },
+      {
+        "section": "divergence",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "Aménagements pour le TDA/H : inutiles, ou mal testés ?",
+        "texte": "L'essai de Fabiano et al. (2026) relance la question de l'utilité des aménagements scolaires pour les élèves avec un TDA/H.\n\n- **Lecture des auteur·es et de la presse :** les aménagements courants n'améliorent ni le comportement ni les résultats ; les ressources devraient aller aux interventions comportementales et au traitement.\n- **Critique d'une ergothérapeute scolaire (14 décembre 2026) :** l'essai teste des aménagements génériques, attribués à tous ; un aménagement individualisé précise pourquoi l'élève en a besoin, pour quelles tâches, combien de temps et avec quel soutien.\n- **Ce que l'essai ne mesure pas :** anxiété, fatigue, sentiment d'équité, examens à fort enjeu.\n\nPoint clé : l'essai montre qu'un aménagement standard ne suffit pas ; il ne montre pas qu'un aménagement ajusté à l'élève est inutile. Pour la compensation des désavantages en Suisse romande, l'argument porte vers un suivi de l'effet, pas vers la suppression."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« Une étude prouve que les aménagements ne servent à rien pour les élèves TDA/H. »** L'essai porte sur des aménagements standardisés, chez des enfants de primaire en programme d'été, avec des mesures à court terme."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah",
+          "tsa"
+        ],
+        "texte": "**« Les réseaux sociaux aggravent la santé mentale des ados TDA/H ou autistes. »** La cohorte ABCD montre des associations dans la même période, cotées par les parents ; elle ne dit pas ce qui vient en premier."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah",
+          "tsa",
+          "dys-tsle"
+        ],
+        "texte": "**« La moitié de ce qu'on voit sur TikTok sur le TDAH est faux. »** Le chiffre vient de 109 vidéos parmi les premiers résultats de recherche, dans une prépublication ; il ne décrit pas le fil personnalisé d'un·e adolescent·e."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "Revue *JAMA* sur le TDA/H (Faraone et al., mise en ligne le 7 décembre 2026, doi 10.1001/jama.2026.21381) : persistance à l'âge adulte chez environ deux enfants sur trois selon la presse ; texte non lu."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "di-tsaf"
+        ],
+        "texte": "Version publiée dans *Scientific Reports* de l'étude sur le TSAF chez les enfants de militaires : confirmer les chiffres de la prépublication (84,6 % de troubles associés)."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "attachement"
+        ],
+        "texte": "Travaux lituaniens sur le trouble de stress post-traumatique complexe à l'adolescence (Kairyte, Zelviene et al., *European Journal of Psychotraumatology*, décembre 2026), dont un suivi sur cinq ans : titres et résultats non confirmés."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "transversal"
+        ],
+        "texte": "Publication de la Loi sur l'école valaisanne au Bulletin officiel et début du délai référendaire de 90 jours."
+      }
+    ]
   }
 ]
