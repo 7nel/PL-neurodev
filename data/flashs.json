@@ -855,5 +855,17 @@
     "limites": "Les effets portent sur le post-traitement face à des listes d'attente ou aux soins habituels ; le suivi à long terme et les écarts selon qui évalue l'anxiété (élève, parents, clinicien·ne) restent mal établis. Recherche arrêtée en 2018 : les essais récents manquent. Je n'ai pas pu ouvrir la source primaire : chiffres tirés de notices de dépôts. Pas de publication solide trouvée dans les dernières 72 h.",
     "pratique": "Au CO, associer les parents au repérage et à la mise en œuvre d'une prise en charge de l'anxiété (TCC adaptée), plutôt que de la confier seule à l'élève, en articulation avec le réseau de soins.",
     "source": "Hillman, K., Dix, K., Ahmed, K., Lietz, P., Trevitt, J., O'Grady, E., Uljarević, M., Vivanti, G., & Hedley, D. (2020). Interventions for anxiety in mainstream school-aged children with autism spectrum disorder: A systematic review. *Campbell Systematic Reviews, 16*(2), e1086. https://doi.org/10.1002/cl2.1086"
+  },
+  {
+    "date": "2026-12-24",
+    "themes": [
+      "tsa"
+    ],
+    "titre": "Camouflage dans l'autisme : une notion encore mesurée de façons hétérogènes",
+    "resume": "Rappel : **la revue systématique de référence sur le camouflage autistique conclut que les mesures diffèrent selon les études** (écart interne-externe vs auto-questionnaire) et qu'elles semblent capter l'intention et l'efficacité du camouflage. Revue systématique de 29 études, enfants et adultes autistes ou avec traits autistiques élevés.",
+    "limites": "Limite principale : une mesure non harmonisée empêche de comparer les études ; la majorité des données concerne des adultes, peu des adolescents. Seuls le résumé et les notices de la revue ont été lus, pas le texte intégral ; aucune recherche de publication des dernières 72 h n'a donné de résultat solide.",
+    "pratique": "Prudence : un élève autiste qui « passe bien » en classe peut masquer ses difficultés ; croiser plusieurs sources (élève, famille, équipe) plutôt que se fier au comportement observé.",
+    "preuve": "nuance",
+    "source": "Cook, J., Hull, L., Crane, L., & Mandy, W. (2021). Camouflaging in autism: A systematic review. *Clinical Psychology Review, 89*, 102080. https://doi.org/10.1016/j.cpr.2021.102080"
   }
 ]
