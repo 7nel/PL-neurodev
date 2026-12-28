@@ -878,5 +878,17 @@
     "limites": "Rien de solide n'a pu être vérifié dans les dernières 72 h, et la source primaire n'était pas accessible : seul un résumé secondaire (communiqué et dépêche) a été consulté, titre, auteur·es et DOI non confirmés. Les chiffres d'effet sont inconnus ; le spectre large relève d'un cadre dimensionnel, débattu face aux catégories diagnostiques.",
     "pratique": "Au CO, repérer les profils par besoins (attention, langage, lecture, motricité) plutôt que par étiquette seule, en restant prudente tant que l'étude n'est pas lue.",
     "source": "Michelini, G., et al. (2026). [Titre non vérifié ; étude sur un spectre neurodéveloppemental large et les résultats scolaires, cohorte de plus de 10 000 enfants britanniques]. *Molecular Psychiatry*. [DOI non vérifié] Résumé secondaire : https://www.news-medical.net/news/20260702/Broad-neurodevelopmental-spectrum-better-predicts-childrens-educational-outcomes.aspx"
+  },
+  {
+    "date": "2026-12-28",
+    "themes": [
+      "di-tsaf"
+    ],
+    "titre": "TSAF à l'école : les interventions ont un petit effet, certitude faible",
+    "resume": "Rappel : faute de publication récente solide, une méta-analyse de référence. Les interventions pour élèves avec TSAF montrent un **effet petit (g = 0,29 ; IC 95 % 0,15–0,43)**, avec une certitude GRADE faible. Revue systématique de 25 études (735 participants, 6–18 ans), dont 10 poolées.",
+    "limites": "Certitude faible (GRADE) et petit nombre d'études poolées ; aucun résultat sur la participation. Interventions et mesures hétérogènes. Je n'ai lu que le résumé et des métadonnées (texte intégral non accessible ici) : détails sur les populations et l'âge à vérifier.",
+    "pratique": "Combiner un travail centré sur l'élève (fonctions exécutives, régulation) et des aménagements du contexte, en suivant les effets sur le terrain plutôt que de présumer un gain.",
+    "preuve": "floue",
+    "source": "Hilly, [co-auteur·es non vérifié·es]. (2023/2024). Effectiveness of interventions for school-aged children and adolescents with fetal alcohol spectrum disorder: A systematic review and meta-analysis. *Disability and Rehabilitation, 46*(9), 1708–1733. https://doi.org/10.1080/09638288.2023.2207043"
   }
 ]
