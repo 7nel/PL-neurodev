@@ -2283,5 +2283,157 @@
         "texte": "Publication de la Loi sur l'école valaisanne au Bulletin officiel et début du délai référendaire de 90 jours."
       }
     ]
+  },
+  {
+    "date_debut": "2026-12-22",
+    "date_fin": "2026-12-28",
+    "titre": "Semaine du 22 au 28 décembre 2026",
+    "essentiel": [
+      "**Le TDA/H persiste à l'âge adulte chez environ deux enfants sur trois.** La grande revue *JAMA* de décembre (Faraone, Cortese et al.) invite à préparer dès le CO le relais vers le secondaire II. Le chiffre dépend de la définition de la persistance, et les bénéfices à long terme du traitement reposent sur des associations observationnelles.",
+      "**Chez l'élève allophone arrivé·e après 5 ans, un TDL ne se distingue pas d'un seul bilan.** Dans un suivi de 62 enfants sur deux ans, les enfants suspectés de TDL restaient plus faibles en moyenne, sans frontière nette avec les autres. Petit échantillon germanophone, résumé seul lu : la conclusion porte sur l'incertitude, pas sur un outil.",
+      "**L'exclusion scolaire explique une petite part des troubles externalisés des ados autistes.** Dans une cohorte britannique de plus de 10 000 jeunes, l'effet indirect est significatif mais faible. Étude d'observation, diagnostic et exclusion rapportés par les parents : elle ne prouve pas qu'éviter l'exclusion réduirait ces troubles."
+    ],
+    "items": [
+      {
+        "section": "etude",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDA/H : persistance à l'âge adulte chez environ deux enfants sur trois",
+        "preuve": "nuance",
+        "texte": "**À retenir :** selon la revue *JAMA* de Faraone, Cortese et al., le TDA/H **persiste à l'âge adulte chez environ deux enfants sur trois**, et les médicaments ont une efficacité moyenne à élevée chez l'enfant et l'adolescent·e.\n\n**Résultats :**\n- Prévalence mondiale de **5,6 % chez les 12–18 ans**, 7,6 % chez les 3–12 ans, 5,1 % chez les 25–29 ans et 0,8 % vers 60 ans (résumé).\n- Les symptômes peuvent réapparaître après une rémission apparente.\n- Stimulants et non-stimulants : efficacité moyenne à élevée face au placebo chez les jeunes, avec une certitude au moins modérée (revue parapluie citée).\n- Le traitement est associé à moins de décès prématurés, de conduites suicidaires, de troubles liés aux substances, de criminalité et d'accidents de la route (communiqués).\n- Le diagnostic reste souvent tardif chez les filles, parfois jusqu'au début de l'âge adulte.\n\n**Ce que ça change :** un TDA/H repéré au CO ne s'éteint pas en général à la fin de la scolarité obligatoire. Le passage au secondaire II ou en apprentissage mérite d'être préparé comme une continuité du soutien. Pour une adolescente aux difficultés attentionnelles discrètes, un TDA/H non diagnostiqué reste une hypothèse à poser.\n\n**L'étude :** revue clinique (« review of reviews ») de six auteur·es, qui synthétise 105 travaux majeurs retenus parmi plus de 2 600 publications de 2010 à 2026. Elle couvre la neurobiologie, le diagnostic, le traitement et l'évolution, de l'âge préscolaire à la vieillesse. Mise en ligne le 7 décembre 2026 (8 décembre selon l'Université de Southampton).\n\n**Niveau de preuve :** modéré : synthèse de méta-analyses par une équipe de référence, mais revue narrative, sans protocole publié, et données de long terme surtout observationnelles.\n\n**Limites :**\n- Les liens entre traitement et issues de vie (mortalité, criminalité, accidents) sont des associations, pas des effets causaux démontrés.\n- Le taux de persistance varie selon qu'on compte le diagnostic complet ou des symptômes résiduels (voir la divergence ci-dessous).\n- Plusieurs auteur·es ont des liens connus avec l'industrie pharmaceutique ; déclarations d'intérêts non lues ici.\n- Seuls le résumé et des communiqués (SUNY Upstate, Southampton, Karolinska, Cincinnati Children's) ont été lus, pas le texte intégral.\n\nFaraone, S. V., Brikell, I., Doyle, A. E., Surman, C. B. H., Froehlich, T. E., & Cortese, S. (2026). Attention-deficit/hyperactivity disorder: A review. *JAMA*. https://doi.org/10.1001/jama.2026.21381 (volume et pages non vérifiés)"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdl-tdc"
+        ],
+        "titre": "Élèves arrivés après 5 ans : pas de frontière nette entre TDL et acquisition de la L2",
+        "preuve": "floue",
+        "texte": "**À retenir :** chez **62 enfants** apprenant l'allemand comme langue seconde depuis l'âge de 5 ans ou plus, les enfants suspectés de TDL sont plus faibles en moyenne, mais **aucune frontière nette ne les sépare des autres**.\n\n**Résultats :**\n- Très grandes différences individuelles dans le rythme d'acquisition de la langue seconde.\n- Les enfants suspectés de TDL obtiennent des scores moyens plus bas à chaque mesure.\n- Rétrospectivement, les deux groupes se chevauchent : les trajectoires ne permettent pas un tri individuel.\n- Les autrices proposent de parler de « TDL suspecté » pour ces enfants.\n\n**Ce que ça change :** pour un·e élève allophone arrivé·e tardivement, une performance faible en français ne suffit pas à poser l'hypothèse d'un TDL. Il faut suivre la progression, documenter la langue première et accepter une étiquette provisoire. C'est l'acquisition d'une langue seconde qui est mesurée ici, pas le trouble lui-même.\n\n**L'étude :** suivi longitudinal sur deux ans d'enfants bilingues tardifs (première exposition à l'allemand après 5 ans), avec un bilan diagnostique du TDL un an après le suivi. Publication dans le *Journal of Speech, Language, and Hearing Research*, signalée en octobre 2026 (hors fenêtre : semaine pauvre en publications).\n\n**Niveau de preuve :** faible : petit échantillon, une seule langue cible, et seuls le résumé et une notice ont été lus.\n\n**Limites :**\n- Résumé seul : mesures, âges exacts, langues premières et critères du TDL non vérifiés.\n- Enfants plus jeunes que les élèves du CO ; transfert à l'adolescence non établi.\n- Allemand L2 en Allemagne : transfert au français en Valais non étudié.\n- 62 enfants : puissance limitée pour comparer des sous-groupes.\n\nBoese, J., & Scherger, A.-L. (2026). Unraveling individual second-language acquisition in late bilingual children with and without suspected developmental language disorder: A longitudinal approach. *Journal of Speech, Language, and Hearing Research*. https://doi.org/10.1044/2026_JSLHR-25-00352"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tdl-tdc"
+        ],
+        "titre": "Enfants bilingues : les erreurs phonologiques dans le récit orientent vers un TDL",
+        "preuve": "floue",
+        "texte": "**À retenir :** chez **100 enfants bilingues** de 5 à 9 ans, **les erreurs phonologiques dans un récit** distinguent le mieux les enfants avec un TDL de leurs pairs au développement typique.\n\n**Résultats :**\n- Les enfants avec un TDL font plus d'erreurs dans plusieurs catégories, dont l'accord sujet-verbe et l'omission du verbe principal.\n- Les erreurs phonologiques seraient le marqueur le plus discriminant.\n- Compter la fréquence des erreurs rapportée à la longueur du récit apporte plus que noter leur seule présence.\n\n**Ce que ça change :** pour un·e élève allophone, une erreur isolée dit peu. C'est leur type et leur fréquence, rapportés à la longueur de ce que l'élève produit, qui orientent l'hypothèse. L'analyse revient à la logopédiste ; l'enseignant·e peut noter des exemples précis.\n\n**L'étude :** comparaison de 50 enfants bilingues avec un TDL et 50 bilingues au développement typique, néerlandais associé à diverses langues familiales. Analyse des types d'erreurs dans une tâche de récit. Publication en ligne dans le *Journal of Child Language* le 28 décembre 2026 ; vraisemblablement le même échantillon que l'article du *JSLHR* signalé dans la revue du 29 septembre au 5 octobre.\n\n**Niveau de preuve :** faible : effectif modeste, groupes linguistiques hétérogènes, et seuls des fragments du résumé ont été lus.\n\n**Limites :**\n- Fragments du résumé seulement : sensibilité, spécificité et tailles d'effet non lues.\n- Langues familiales très diverses : certains patrons peuvent dépendre de la proximité entre les langues (limite signalée par les auteur·es).\n- Enfants de 5–9 ans et néerlandais : transfert à l'adolescence et au français non établi.\n- Comparaison de groupes : la discrimination au niveau individuel n'est pas démontrée.\n\nVan den Eynde, [initiales et co-auteur·es non vérifié·es]. (2026). A comparison of narrative error patterns in bilingual children with typical development and developmental language disorder. *Journal of Child Language*. https://www.cambridge.org/core/journals/journal-of-child-language/article/comparison-of-narrative-error-patterns-in-bilingual-children-with-typical-development-and-developmental-language-disorder/4F6A32706F2685163922E04A4D471684 (DOI non vérifié)"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "tsa"
+        ],
+        "titre": "Ados autistes : l'exclusion scolaire explique une petite part des troubles externalisés",
+        "preuve": "nuance",
+        "texte": "**À retenir :** dans une cohorte de **10 228 jeunes britanniques**, l'exclusion scolaire au secondaire **explique une petite part du lien entre autisme et troubles externalisés**, mais pas des troubles internalisés.\n\n**Résultats :**\n- Les adolescent·es autistes sont plus souvent exclu·es de l'école que leurs pairs.\n- Effet indirect via l'exclusion sur les troubles externalisés : **0,03 (IC 95 % 0,004–0,06 ; p = 0,024)**.\n- Aucun effet indirect sur les troubles internalisés (anxiété, humeur).\n- Selon un commentaire, environ 4,9 % de l'effet total passerait par l'exclusion.\n\n**Ce que ça change :** l'exclusion d'un·e élève autiste peut retirer des soutiens protecteurs, selon l'hypothèse des auteur·es. C'est un levier modifiable, mais modeste : éviter l'exclusion ne suffira pas à réduire les troubles du comportement.\n\n**L'étude :** analyse de la Millennium Cohort Study (Royaume-Uni, vagues 1 à 7). Méthode de médiation par g-formule, qui sépare l'effet direct de l'autisme et l'effet indirect via l'exclusion. Publication en ligne le 26 septembre 2026 dans le *Journal of Autism and Developmental Disorders*, en accès libre (hors fenêtre).\n\n**Niveau de preuve :** modéré : cohorte populationnelle large et méthode de médiation adaptée, mais étude d'observation à effet très faible.\n\n**Limites :**\n- Diagnostic d'autisme et exclusion rapportés par les parents.\n- Effet indirect petit ; un commentaire le juge non significatif dans une autre présentation des résultats.\n- La mesure des troubles externalisés inclut des difficultés attentionnelles, ce qui brouille le lien avec la santé mentale.\n- Système d'exclusion britannique, différent des renvois temporaires en Valais ; résumé et commentaires lus, pas le texte intégral.\n\nYeoman, [initiale non vérifiée], Cieplinska, [initiale non vérifiée], Lye, [initiale non vérifiée], & Totsika, V. (2026). School exclusion as a partial mediator between autism and adolescent mental health. *Journal of Autism and Developmental Disorders*. https://doi.org/10.1007/s10803-026-07550-7"
+      },
+      {
+        "section": "etude",
+        "themes": [
+          "attachement",
+          "transversal"
+        ],
+        "titre": "Expériences adverses cumulées : 22 études sur 24 les lient à une scolarité plus fragile",
+        "preuve": "floue",
+        "texte": "**À retenir :** **22 des 24 études** recensées associent l'accumulation d'expériences adverses dans l'enfance à de moins bons résultats scolaires à l'adolescence.\n\n**Résultats :**\n- Plus d'expériences adverses va avec moins de réussite, moins d'engagement, plus d'absentéisme, plus de redoublements et de décrochage.\n- Neuf études décrivent des voies intermédiaires : santé mentale et comportement, processus biopsychosociaux, et processus scolaires.\n- Le lien avec l'absentéisme serait légèrement atténué quand le sentiment d'appartenance à l'école est fort.\n\n**Ce que ça change :** pour des élèves au parcours difficile, l'engagement, la présence et le lien à l'école sont les points d'appui que les auteur·es désignent. Cela conforte le travail relationnel d'une classe ressource, sans prouver qu'il change les trajectoires.\n\n**L'étude :** revue de portée (*scoping review*) de 24 études menées aux États-Unis sur les expériences adverses cumulées et la scolarité à l'adolescence. Publication dans le *Journal of School Health*, septembre 2026 (hors fenêtre).\n\n**Niveau de preuve :** faible : revue de portée sans méta-analyse, études d'observation, seuls le résumé et des notices ont été lus.\n\n**Limites :**\n- Études corrélationnelles : pas de lien causal ni de taille d'effet commune.\n- Une revue de portée ne pondère pas les études selon leur qualité.\n- Études toutes américaines ; contexte scolaire et social suisse différent.\n- Le score cumulé d'expériences adverses ne distingue ni le type, ni l'âge, ni la durée de l'exposition.\n\nStoddard, S., Moore, [initiale non vérifiée], Polick, [initiale non vérifiée], & Moss, [initiale non vérifiée]. (2026). Cumulative adverse childhood experiences (ACEs) and school outcomes during adolescence: A scoping review. *Journal of School Health, 96*(9), e70209. https://doi.org/10.1111/josh.70209"
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**Pour un·e élève de 11e avec un TDA/H, préparer avant la fin de l'année le relais des aménagements vers l'apprentissage ou le secondaire II (demande de compensation des désavantages, transmission au lieu de formation avec l'accord de la famille).** Appui : Faraone et al. (2026), où le trouble persiste chez environ deux enfants sur trois. Réserve : chiffre de population ; il ne dit pas quel·le élève restera en difficulté ni quel soutien l'aidera."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tdl-tdc"
+        ],
+        "texte": "**Pour un·e élève allophone arrivé·e tardivement, garder trace de sa progression en français sur plusieurs mois (exemples datés de production orale et écrite) avant de demander un bilan de TDL.** Appui : Boese et Scherger (2026), où un seul temps de mesure ne sépare pas TDL et acquisition de la langue seconde, et Van den Eynde et al. (2026), où le type d'erreur oriente plus que leur présence. Réserve : enfants plus jeunes et autres langues ; la langue première reste à documenter avec la famille et un·e interprète."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "tsa"
+        ],
+        "texte": "**Avant un renvoi temporaire d'un·e élève autiste, chercher d'abord une solution qui maintient le lien à l'école (temps réduit, lieu calme, référent·e), et le documenter.** Appui : Totsika et al. (2026), où l'exclusion explique une petite part des troubles externalisés. Réserve : effet faible, étude d'observation britannique ; l'hypothèse des soutiens perdus n'est pas testée."
+      },
+      {
+        "section": "implication_co",
+        "themes": [
+          "attachement",
+          "transversal"
+        ],
+        "texte": "**Avec les élèves au parcours adverse, suivre la présence et l'engagement comme des indicateurs à part entière, et soigner le sentiment d'appartenance au groupe.** Appui : Stoddard et al. (2026), où l'appartenance à l'école atténue légèrement le lien entre adversité et absentéisme. Réserve : associations issues d'études américaines ; l'effet d'une intervention sur l'appartenance n'est pas testé."
+      },
+      {
+        "section": "contexte_suisse",
+        "themes": [
+          "transversal"
+        ],
+        "titre": "Loi sur l'école valaisanne : à la fin de l'année, toujours aucune publication ni référendum trouvés",
+        "texte": "Aucune publication de la Loi sur l'école valaisanne (LEV) au Bulletin officiel ni aucun référendum n'a été trouvé au 28 décembre 2026.\n\nLe Grand Conseil l'a adoptée le 13 novembre 2026 (103 voix contre 18, 6 abstentions). Elle prévoit la cantonalisation des directions de l'école obligatoire, pour environ 10 millions de francs de dépenses supplémentaires. Le délai référendaire de 90 jours ne court qu'après la publication. Aucune autre actualité romande sur l'enseignement spécialisé (CSPS, CIIP, Office de l'enseignement spécialisé) n'a été repérée pendant cette semaine de fêtes.\n\nStatut : sources secondaires (presse régionale, novembre 2026) ; le Bulletin officiel et les sites cantonaux n'étaient pas consultables depuis cette session."
+      },
+      {
+        "section": "divergence",
+        "themes": [
+          "tdah"
+        ],
+        "titre": "TDA/H à l'âge adulte : deux tiers de persistance, ou bien moins ?",
+        "texte": "Le chiffre de persistance du TDA/H à l'âge adulte varie fortement selon ce que l'on compte.\n\n- **Revue *JAMA* (Faraone et al., 2026) :** environ deux enfants sur trois gardent un TDA/H à l'âge adulte, avec des rechutes après rémission.\n- **Lecture plus restrictive :** si l'on exige le diagnostic complet, la persistance est bien plus basse. Une méta-analyse antérieure du même premier auteur l'estimait à environ 15 % à 25 ans, contre environ 65 % en comptant la rémission partielle (Faraone et al., 2006, chiffres de mémoire, non revérifiés cette semaine).\n- **Trajectoires fluctuantes :** des suivis longs (dont l'étude MTA) décrivent des périodes de rémission et de retour des symptômes plutôt qu'une sortie nette (souvenir de la littérature, non revérifié).\n\nPoint clé : « deux tiers » désigne des symptômes encore gênants, pas forcément un diagnostic complet. Pour la pratique, l'enjeu est la gêne fonctionnelle à la transition, pas l'étiquette."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« Les traitements du TDA/H réduisent la mortalité, la criminalité et les accidents. »** Ces résultats viennent d'études de registres : ils montrent des associations, souvent robustes, mais pas un effet causal établi par essai."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "**« L'imagerie cérébrale révèle deux sous-types de TDA/H. »** L'information circule par un commentaire (*Science Bulletin*) d'une étude de 270 enfants dont la source primaire n'a pas été identifiée ; l'auteure elle-même rappelle que ces profils ne prédisent encore ni l'évolution ni la réponse au traitement."
+      },
+      {
+        "section": "zone_floue",
+        "themes": [
+          "tdl-tdc"
+        ],
+        "texte": "**« Un·e élève allophone qui fait beaucoup d'erreurs en français a sans doute un TDL. »** Les deux études de la semaine montrent l'inverse : à un temps donné, l'acquisition d'une langue seconde et le trouble se chevauchent largement."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "tdah"
+        ],
+        "texte": "Source primaire de l'étude sur les « chartes cérébrales » du TDA/H (deux profils chez 270 enfants), commentée dans *Science Bulletin* en décembre 2026 : revue, auteur·es et DOI à identifier."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "transversal"
+        ],
+        "texte": "Étude de Michelini et al. (*Molecular Psychiatry*, 2026) sur un spectre neurodéveloppemental large et les acquis scolaires (flash du 26 décembre) : titre, DOI et tailles d'effet restent à vérifier."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "di-tsaf"
+        ],
+        "texte": "Version publiée dans *Scientific Reports* de l'étude sur le TSAF chez les enfants de militaires (84,6 % de troubles associés dans la prépublication) : toujours non trouvée."
+      },
+      {
+        "section": "a_surveiller",
+        "themes": [
+          "transversal"
+        ],
+        "texte": "Publication de la Loi sur l'école valaisanne au Bulletin officiel et début du délai référendaire de 90 jours, à surveiller dès la rentrée de janvier."
+      }
+    ]
   }
 ]
