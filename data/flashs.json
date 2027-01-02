@@ -939,5 +939,17 @@
     "pratique": "Comme repère, environ 1 élève sur 100 peut présenter une DI : pertinent pour anticiper des besoins d'adaptation en classe ressource, sans en déduire un profil individuel.",
     "preuve": "nuance",
     "source": "Maulik, P. K., Mascarenhas, M. N., Mathers, C. D., Dua, T., & Saxena, S. (2011). Prevalence of intellectual disability: A meta-analysis of population-based studies. *Research in Developmental Disabilities, 32*(2), 419–436. https://doi.org/10.1016/j.ridd.2010.12.018"
+  },
+  {
+    "date": "2027-01-02",
+    "themes": [
+      "tsa"
+    ],
+    "titre": "Autisme : le rapport garçons/filles est plutôt de 3 pour 1 que de 4 pour 1",
+    "resume": "Rappel : **le rapport garçons/filles dans l'autisme est estimé à environ 3 pour 1, et non 4 pour 1** ; les études à dépistage actif de population (≈ 3,25:1) trouvent un rapport plus faible que celles fondées sur les dossiers de services (≈ 4,6:1). Revue systématique et méta-analyse de 54 études, environ 13,8 millions de participants dont 53 712 avec TSA.",
+    "limites": "Rappel d'une publication de 2017, pas une nouveauté : aucune publication récente assez solide n'a été trouvée (PubMed inaccessible depuis cet environnement). Seul l'abstract et des résumés secondaires ont été consultés, pas le texte intégral. Le rapport reflète en partie des biais diagnostiques possibles chez les filles, sans que la cause précise soit établie ; zone floue, et la part de filles autistes non repérées à l'adolescence reste incertaine.",
+    "pratique": "Au CO, ne pas écarter l'hypothèse d'un TSA chez une élève au seul motif qu'elle est une fille, surtout si la demande vient d'une anxiété, d'un épuisement scolaire ou d'un camouflage social ; rester prudente, l'évaluation relève de spécialistes.",
+    "preuve": "nuance",
+    "source": "Loomes, R., Hull, L., & Mandy, W. P. L. (2017). What is the male-to-female ratio in autism spectrum disorder? A systematic review and meta-analysis. *Journal of the American Academy of Child & Adolescent Psychiatry, 56*(6), 466–474. https://doi.org/10.1016/j.jaac.2017.03.013"
   }
 ]
